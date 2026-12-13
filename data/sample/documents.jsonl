@@ -1,0 +1,3 @@
+{"id": "doc1", "text": "La entrega de turno resume el estado del paciente, los eventos de las últimas horas y las tareas pendientes."}
+{"id": "doc2", "text": "Una anamnesis completa incluye queja principal, historia de la enfermedad actual, antecedentes y revisión por sistemas."}
+{"id": "doc3", "text": "LoRA ajusta modelos grandes entrenando matrices de bajo rango y mantiene congelados los pesos originales."}

@@ -1,0 +1,12 @@
+# Mínimo para la plantilla (las pruebas solo necesitan pytest)
+pytest>=8
+requests>=2.31
+gradio>=4.0
+# Descomenten según el proyecto:
+# torch
+# transformers
+# peft
+# datasets
+# accelerate
+# bitsandbytes
+# sentence-transformers

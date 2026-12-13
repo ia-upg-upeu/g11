@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secretos
+.env
+*.key
+
+# Datos y pesos (usar enlaces externos)
+data/*
+!data/README.md
+!data/sample/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.gguf
+outputs/
+runs/
+wandb/
+mlruns/
+
+# Sistema
+.DS_Store
+Thumbs.db

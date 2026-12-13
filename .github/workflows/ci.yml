@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: No files larger than 50 MB
+        run: |
+          large=$(find . -path ./.git -prune -o -type f -size +50M -print)
+          if [ -n "$large" ]; then echo "Files too large:"; echo "$large"; exit 1; fi
+
+      - name: No secrets or model weights
+        run: |
+          forbidden=$(git ls-files | grep -E '(^|/)\.env$|\.(pt|pth|ckpt|safetensors|bin|onnx|h5|gguf)$' || true)
+          if [ -n "$forbidden" ]; then echo "Forbidden files:"; echo "$forbidden"; exit 1; fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Smoke tests
+        run: |
+          pip install pytest
+          python -m pytest -q
