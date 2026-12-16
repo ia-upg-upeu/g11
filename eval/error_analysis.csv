@@ -1,0 +1,13 @@
+case,file,true_dish,predicted_top1,predicted_top2,predicted_top3,confidence,error_type,note,seafood_or_fish_missed
+1,Aguadito/81_Aguadito.jpg,Aguadito,Caldo de Gallina,Locro,Pollo al horno con puré,0.6341,Plato parecido,Ambos son sopas de pollo con verduras; servido en táper,no
+2,Pulpo al Olivo/88_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Tallarin Saltado,Olluquito,0.4544,Nombre poco conocido,Galletas y salsa morada; el modelo no reconoce el plato,sí
+3,Aguadito/35_Aguadito.jpg,Aguadito,Caldo de Gallina,Sopa a la Minuta,Locro,0.5712,Plato parecido,Sopa de pollo servida en la olla,no
+4,Ocopa/14_Ocopa.jpg,Ocopa,Aji de Gallina,Humitas,Patasca,0.1819,Nombre poco conocido,Salsa verde sobre papas; ninguna de las 3 opciones es correcta,no
+5,Papa a la Huancaina/95_Papa_Huancaina.jpg,Papa a la Huancaina,Choclo con Queso,Aji de Gallina,Papa Rellena,0.1869,Sin causa visible,"Plato típico bien presentado; confianza baja (0,19)",no
+6,Carapulcra/01_Carapulcra.jpg,Carapulcra,Escabeche,Picante de cuy,Chicharron de cerdo,0.4107,Presentación poco común,Guiso dentro de un táper,no
+7,Aguadito/05_Aguadito.jpg,Aguadito,Locro,Caldo de Gallina,Sopa a la Minuta,0.5024,Plato parecido,Sopa verde en tazón; Locro y Caldo de gallina también son sopas,no
+8,Choritos a la Chalaca/13_Choritos_Chalaca.jpg,Choritos a la Chalaca,Arroz con Mariscos,Olluquito,Papa a la Huancaina,0.3947,Presentación poco común,Choritos en bandeja de plástico; la IA elige otro plato con mariscos,no
+9,Arroz con Mariscos/88_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz Chaufa,Arroz Tapado,Arroz con Mariscos,0.3309,Plato parecido,Arroz anaranjado; el plato correcto aparece en tercer lugar,sí
+10,Picante de cuy/05_Picante_Cuy.jpg,Picante de cuy,Carapulcra,Bisteck a lo Pobre,Papa Rellena,0.1515,Plato parecido,Guiso rojizo en táper sobre papas,no
+11,Locro/53_Locro.jpg,Locro,Cau Cau,Sopa a la Minuta,Choclo con Queso,0.1154,Plato parecido,Guiso amarillo con choclo,no
+12,Ceviche/18_Ceviche.jpg,Ceviche,Papa a la Huancaina,Ocopa,Caldo de Gallina,0.1516,Sin causa visible,"Ceviche con camote y choclo bien visible; confianza baja (0,15)",sí
