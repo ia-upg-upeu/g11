@@ -1,0 +1,521 @@
+file,label,top1,top2,top3,confidence
+Aguadito/08_Aguadito.jpg,Aguadito,Olluquito,Sopa a la Minuta,Arroz Tapado,0.1644
+Aguadito/09_Aguadito.jpg,Aguadito,Caldo de Gallina,Olluquito,Arroz Tapado,0.2922
+Aguadito/10_Aguadito.jpg,Aguadito,Arroz Tapado,Locro,Sopa a la Minuta,0.1305
+Aguadito/11_Aguadito.jpg,Aguadito,Olluquito,Aguadito,Humitas,0.2539
+Aguadito/12_Aguadito.jpg,Aguadito,Aguadito,Olluquito,Humitas,0.1862
+Aguadito/13_Aguadito.jpg,Aguadito,Caldo de Gallina,Arroz Tapado,Locro,0.1572
+Aguadito/14_Aguadito.jpg,Aguadito,Olluquito,Aguadito,Sopa a la Minuta,0.2319
+Aguadito/32_Aguadito.jpg,Aguadito,Olluquito,Tallarines Verdes,Aguadito,0.1371
+Aguadito/34_Aguadito.jpg,Aguadito,Locro,Sopa a la Minuta,Arroz Tapado,0.6512
+Aguadito/67_Aguadito.jpg,Aguadito,Locro,Caldo de Gallina,Arroz con Pollo,0.1418
+Aguadito/84_Aguadito.jpg,Aguadito,Caldo de Gallina,Olluquito,Aguadito,0.4853
+Aguadito/91_Aguadito.jpg,Aguadito,Olluquito,Aguadito,Choritos a la Chalaca,0.1664
+Aguadito/92_Aguadito.jpg,Aguadito,Olluquito,Arroz Tapado,Aguadito,0.111
+Aguadito/93_Aguadito.jpg,Aguadito,Arroz con Pollo,Pollo al horno con puré,Caldo de Gallina,0.3106
+Aguadito/96_Aguadito.jpg,Aguadito,Arroz Tapado,Caldo de Gallina,Arroz con Pollo,0.1466
+Aji de Gallina/01_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.861
+Aji de Gallina/23_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Sopa a la Minuta,Arroz con Pollo,0.9158
+Aji de Gallina/24_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Sopa a la Minuta,Caldo de Gallina,0.9313
+Aji de Gallina/26_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Sopa a la Minuta,Arroz Chaufa,0.9539
+Aji de Gallina/27_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Sopa a la Minuta,Arroz Chaufa,0.9905
+Aji de Gallina/30_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Arroz Chaufa,Arroz Tapado,0.9909
+Aji de Gallina/31_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Sopa a la Minuta,Arroz con Pollo,0.4181
+Aji de Gallina/32_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Arroz Chaufa,Arroz con Pollo,0.9792
+Aji de Gallina/33_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Sopa a la Minuta,Arroz Chaufa,0.9923
+Aji de Gallina/34_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Arroz con Pollo,Arroz Chaufa,0.9976
+Aji de Gallina/35_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Arroz Chaufa,Arroz con Pollo,0.9656
+Aji de Gallina/36_Aji_de_Gallina.jpg,Aji de Gallina,Arroz Tapado,Arroz Chaufa,Aji de Gallina,0.1854
+Aji de Gallina/37_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Tallarines Verdes,Arroz Chaufa,0.7022
+Aji de Gallina/69_Aji_de_Gallina.jpg,Aji de Gallina,Aji de Gallina,Causa Limeña,Arroz con Pollo,0.8864
+Aji de Gallina/93_Aji_de_Gallina.jpg,Aji de Gallina,Locro,Sopa a la Minuta,Arroz Tapado,0.2396
+Anticuchos/04_Anticuchos.jpg,Anticuchos,Bisteck a lo Pobre,Choclo con Queso,Olluquito,0.674
+Anticuchos/05_Anticuchos.jpg,Anticuchos,Anticuchos,Bisteck a lo Pobre,Olluquito,0.3649
+Anticuchos/06_Anticuchos.jpg,Anticuchos,Anticuchos,Bisteck a lo Pobre,Olluquito,0.8837
+Anticuchos/11_Anticuchos.jpg,Anticuchos,Anticuchos,Bisteck a lo Pobre,Lentejitas,0.5099
+Anticuchos/12_Anticuchos.jpg,Anticuchos,Bisteck a lo Pobre,Papa Rellena,Anticuchos,0.4923
+Anticuchos/13_Anticuchos.jpg,Anticuchos,Anticuchos,Chicharron de cerdo,Olluquito,0.8039
+Anticuchos/15_Anticuchos.jpg,Anticuchos,Anticuchos,Bisteck a lo Pobre,Choritos a la Chalaca,0.9944
+Anticuchos/18_Anticuchos.jpg,Anticuchos,Anticuchos,Chicharron de cerdo,Bisteck a lo Pobre,0.9089
+Anticuchos/20_Anticuchos.jpg,Anticuchos,Anticuchos,Choritos a la Chalaca,Olluquito,0.7616
+Anticuchos/21_Anticuchos.jpg,Anticuchos,Anticuchos,Lomo Saltado,Choritos a la Chalaca,0.8191
+Anticuchos/39_Anticuchos.jpg,Anticuchos,Anticuchos,Bisteck a lo Pobre,Choritos a la Chalaca,0.9844
+Anticuchos/41_Anticuchos.jpg,Anticuchos,Anticuchos,Bisteck a lo Pobre,Chicharron de cerdo,0.993
+Anticuchos/50_Anticuchos.jpg,Anticuchos,Anticuchos,Aguadito,Olluquito,0.1196
+Anticuchos/62_Anticuchos.jpg,Anticuchos,Anticuchos,Chicharron de cerdo,Tacu Tacu,0.9122
+Anticuchos/76_Anticuchos.jpg,Anticuchos,Anticuchos,Chicharron de cerdo,Carapulcra,0.9757
+Arroz Chaufa/04_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Cau Cau,Arroz Tapado,0.6476
+Arroz Chaufa/14_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Arroz con Pollo,0.4341
+Arroz Chaufa/15_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Tacu Tacu,0.6764
+Arroz Chaufa/16_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Arroz con Pollo,0.5748
+Arroz Chaufa/17_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Aguadito,0.3361
+Arroz Chaufa/19_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Arroz con Pollo,0.3591
+Arroz Chaufa/20_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Arroz con Pollo,0.5327
+Arroz Chaufa/21_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz con Mariscos,Arroz Chaufa,Arroz Tapado,0.2935
+Arroz Chaufa/23_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Tapado,Arroz con Pollo,Arroz con Mariscos,0.2047
+Arroz Chaufa/26_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Tapado,Arroz Chaufa,Chanfainita,0.1296
+Arroz Chaufa/28_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz Chaufa,Arroz Tapado,Cau Cau,0.6844
+Arroz Chaufa/31_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz con Pollo,Arroz Chaufa,Arroz Tapado,0.395
+Arroz Chaufa/50_Arroz_Chaufa.jpg,Arroz Chaufa,Arroz con Pollo,Arroz Chaufa,Arroz Tapado,0.3565
+Arroz Tapado/75_Arroz_Tapado.jpg,Arroz Tapado,Aji de Gallina,Causa Limeña,Arroz Chaufa,0.2013
+Arroz Tapado/76_Arroz_Tapado.jpg,Arroz Tapado,Aji de Gallina,Arroz Tapado,Arroz Chaufa,0.6633
+Arroz Tapado/77_Arroz_Tapado.jpg,Arroz Tapado,Arroz Chaufa,Aji de Gallina,Arroz Tapado,0.2217
+Arroz Tapado/90_Arroz_Tapado.jpg,Arroz Tapado,Aji de Gallina,Chanfainita,Bisteck a lo Pobre,0.1723
+Arroz Tapado/91_Arroz_Tapado.jpg,Arroz Tapado,Arroz Tapado,Arroz Chaufa,Aji de Gallina,0.3389
+Arroz Tapado/92_Arroz_Tapado.jpg,Arroz Tapado,Aji de Gallina,Humitas,Choritos a la Chalaca,0.6764
+Arroz Tapado/96_Arroz_Tapado.jpg,Arroz Tapado,Aji de Gallina,Arroz Tapado,Bisteck a lo Pobre,0.4527
+Arroz Tapado/100_Arroz_Tapado.jpg,Arroz Tapado,Arroz con Pollo,Arroz Tapado,Arroz con Mariscos,0.1875
+Arroz con Mariscos/01_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Arroz Tapado,0.3395
+Arroz con Mariscos/03_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz Chaufa,Arroz con Pollo,0.7384
+Arroz con Mariscos/04_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Arroz Tapado,0.3508
+Arroz con Mariscos/05_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Arroz Tapado,0.9785
+Arroz con Mariscos/06_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Pollo,Arroz con Mariscos,Choritos a la Chalaca,0.2503
+Arroz con Mariscos/09_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz Chaufa,Arroz Tapado,0.5823
+Arroz con Mariscos/52_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Arroz Tapado,0.2649
+Arroz con Mariscos/80_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz Chaufa,Arroz Tapado,0.4153
+Arroz con Mariscos/95_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Chicharron de Mariscos,0.8
+Arroz con Mariscos/96_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Chicharron de Mariscos,Tallarin Saltado,0.5422
+Arroz con Mariscos/97_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Chicharron de Mariscos,0.7072
+Arroz con Mariscos/98_Arroz_Mariscos.jpg,Arroz con Mariscos,Chicharron de Mariscos,Arroz con Mariscos,Pulpo al Olivo,0.7661
+Arroz con Mariscos/99_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Chicharron de Mariscos,Arroz con Pollo,0.6537
+Arroz con Mariscos/100_Arroz_Mariscos.jpg,Arroz con Mariscos,Arroz con Mariscos,Arroz con Pollo,Chicharron de Mariscos,0.415
+Arroz con Pollo/05_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Pollo al horno con puré,Arroz Tapado,0.5852
+Arroz con Pollo/10_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz Tapado,Tallarines Verdes,Cau Cau,0.2421
+Arroz con Pollo/11_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Arroz Tapado,Pollo al horno con puré,0.4961
+Arroz con Pollo/14_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Pollo al horno con puré,Arroz Tapado,0.7759
+Arroz con Pollo/15_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Arroz Tapado,Pollo al horno con puré,0.6683
+Arroz con Pollo/16_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Pollo al horno con puré,Arroz Tapado,0.7904
+Arroz con Pollo/17_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Pollo al horno con puré,Pollo a la Brasa,0.7837
+Arroz con Pollo/18_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Pollo al horno con puré,Pollo a la Brasa,0.8877
+Arroz con Pollo/19_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Pollo al horno con puré,Pollo a la Brasa,0.7423
+Arroz con Pollo/27_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Arroz Tapado,Arroz con Mariscos,0.631
+Arroz con Pollo/28_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz Tapado,Arroz con Pollo,Arroz Chaufa,0.5071
+Arroz con Pollo/44_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz Tapado,Tallarines Verdes,Arroz con Mariscos,0.6159
+Arroz con Pollo/45_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz con Pollo,Arroz Tapado,Arroz con Mariscos,0.3708
+Arroz con Pollo/46_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz Tapado,Tallarines Verdes,Olluquito,0.2574
+Arroz con Pollo/90_Arroz_con_Pollo.jpg,Arroz con Pollo,Arroz Tapado,Tallarines Verdes,Arroz Chaufa,0.295
+Bisteck a lo Pobre/04_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Olluquito,Choritos a la Chalaca,0.3615
+Bisteck a lo Pobre/07_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Aji de Gallina,Olluquito,0.5064
+Bisteck a lo Pobre/16_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Aji de Gallina,Olluquito,0.5796
+Bisteck a lo Pobre/17_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Aji de Gallina,Bisteck a lo Pobre,Choritos a la Chalaca,0.7351
+Bisteck a lo Pobre/32_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Olluquito,Choritos a la Chalaca,Aguadito,0.3605
+Bisteck a lo Pobre/40_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Aji de Gallina,Choritos a la Chalaca,0.3895
+Bisteck a lo Pobre/52_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Chanfainita,Choritos a la Chalaca,0.5151
+Bisteck a lo Pobre/53_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Aji de Gallina,Choritos a la Chalaca,Bisteck a lo Pobre,0.2132
+Bisteck a lo Pobre/59_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Choritos a la Chalaca,Olluquito,0.3032
+Bisteck a lo Pobre/61_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Choritos a la Chalaca,Bisteck a lo Pobre,Chanfainita,0.2745
+Bisteck a lo Pobre/66_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Choritos a la Chalaca,Lomo Saltado,0.7353
+Bisteck a lo Pobre/72_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Choritos a la Chalaca,Chanfainita,0.4178
+Bisteck a lo Pobre/79_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Olluquito,Lomo Saltado,0.77
+Bisteck a lo Pobre/82_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Bisteck a lo Pobre,Aji de Gallina,Lomo Saltado,0.4162
+Bisteck a lo Pobre/89_Bisteck_A_Lo_Pobre.jpg,Bisteck a lo Pobre,Aji de Gallina,Bisteck a lo Pobre,Lomo Saltado,0.3952
+Caldo de Gallina/02_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Sopa a la Minuta,Aji de Gallina,0.5315
+Caldo de Gallina/03_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Sopa a la Minuta,Tacu Tacu,0.3475
+Caldo de Gallina/06_Caldo_de_Gallina.jpg,Caldo de Gallina,Sopa a la Minuta,Caldo de Gallina,Ceviche,0.2752
+Caldo de Gallina/07_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Sopa a la Minuta,Tallarines Verdes,0.207
+Caldo de Gallina/09_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Sopa a la Minuta,Tacu Tacu,0.3329
+Caldo de Gallina/10_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Aguadito,Ceviche,0.1505
+Caldo de Gallina/16_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Patasca,Cau Cau,0.4417
+Caldo de Gallina/20_Caldo_de_Gallina.jpg,Caldo de Gallina,Sopa a la Minuta,Aji de Gallina,Caldo de Gallina,0.5511
+Caldo de Gallina/22_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Sopa a la Minuta,Pollo al horno con puré,0.6504
+Caldo de Gallina/51_Caldo_de_Gallina.jpg,Caldo de Gallina,Sopa a la Minuta,Caldo de Gallina,Aguadito,0.5823
+Caldo de Gallina/60_Caldo_de_Gallina.jpg,Caldo de Gallina,Caldo de Gallina,Aji de Gallina,Sopa a la Minuta,0.4959
+Caldo de Gallina/81_Caldo_de_Gallina.jpg,Caldo de Gallina,Sopa a la Minuta,Caldo de Gallina,Olluquito,0.8005
+Caldo de Gallina/84_Caldo_de_Gallina.jpg,Caldo de Gallina,Sopa a la Minuta,Papa a la Huancaina,Caldo de Gallina,0.6355
+Caldo de Gallina/85_Caldo_de_Gallina.jpg,Caldo de Gallina,Escabeche,Sopa a la Minuta,Ceviche,0.6879
+Caldo de Gallina/92_Caldo_de_Gallina.jpg,Caldo de Gallina,Sopa a la Minuta,Papa a la Huancaina,Caldo de Gallina,0.5962
+Carapulcra/02_Carapulcra.jpg,Carapulcra,Bisteck a lo Pobre,Olluquito,Aguadito,0.4078
+Carapulcra/08_Carapulcra.jpg,Carapulcra,Arroz Chaufa,Aji de Gallina,Arroz Tapado,0.2623
+Carapulcra/09_Carapulcra.jpg,Carapulcra,Sopa a la Minuta,Arroz con Mariscos,Olluquito,0.2137
+Carapulcra/10_Carapulcra.jpg,Carapulcra,Sopa a la Minuta,Choritos a la Chalaca,Picante de cuy,0.1977
+Carapulcra/11_Carapulcra.jpg,Carapulcra,Olluquito,Sopa a la Minuta,Aguadito,0.2289
+Carapulcra/14_Carapulcra.jpg,Carapulcra,Aji de Gallina,Locro,Arroz Chaufa,0.3081
+Carapulcra/15_Carapulcra.jpg,Carapulcra,Picante de cuy,Papa Rellena,Chanfainita,0.1417
+Carapulcra/16_Carapulcra.jpg,Carapulcra,Humitas,Picante de cuy,Pollo a la Brasa,0.094
+Cau Cau/86_Cau_Cau.jpg,Cau Cau,Sopa a la Minuta,Cau Cau,Tacu Tacu,0.2384
+Cau Cau/87_Cau_Cau.jpg,Cau Cau,Locro,Sopa a la Minuta,Picante de cuy,0.175
+Cau Cau/88_Cau_Cau.jpg,Cau Cau,Aji de Gallina,Arroz con Pollo,Causa Limeña,0.3558
+Cau Cau/89_Cau_Cau.jpg,Cau Cau,Picante de cuy,Aji de Gallina,Causa Limeña,0.2843
+Cau Cau/94_Cau_Cau.jpg,Cau Cau,Causa Limeña,Tacu Tacu,Cau Cau,0.1662
+Cau Cau/95_Cau_Cau.jpg,Cau Cau,Arroz con Pollo,Locro,Aji de Gallina,0.2994
+Cau Cau/96_Cau_Cau.jpg,Cau Cau,Picante de cuy,Cau Cau,Choritos a la Chalaca,0.1178
+Cau Cau/98_Cau_Cau.jpg,Cau Cau,Aji de Gallina,Causa Limeña,Cau Cau,0.387
+Cau Cau/99_Cau_Cau.jpg,Cau Cau,Causa Limeña,Picante de cuy,Choritos a la Chalaca,0.1098
+Cau Cau/100_Cau_Cau.jpg,Cau Cau,Causa Limeña,Cau Cau,Aji de Gallina,0.1362
+Causa Limeña/11_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Papa Rellena,0.9836
+Causa Limeña/12_Causa_Limeña.jpg,Causa Limeña,Aji de Gallina,Causa Limeña,Choritos a la Chalaca,0.5329
+Causa Limeña/13_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Choclo con Queso,0.964
+Causa Limeña/15_Causa_Limeña.jpg,Causa Limeña,Aji de Gallina,Causa Limeña,Ceviche,0.3586
+Causa Limeña/18_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Choclo con Queso,Tacu Tacu,0.3238
+Causa Limeña/37_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Papa Rellena,0.6994
+Causa Limeña/46_Causa_Limeña.jpg,Causa Limeña,Ceviche,Causa Limeña,Chanfainita,0.5239
+Causa Limeña/50_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Rocoto Relleno,0.3992
+Causa Limeña/64_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Olluquito,0.4575
+Causa Limeña/68_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Ceviche,0.4953
+Causa Limeña/73_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Choritos a la Chalaca,0.5038
+Causa Limeña/76_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Tacu Tacu,0.8952
+Causa Limeña/81_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Papa Rellena,0.9398
+Causa Limeña/98_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Aji de Gallina,Choclo con Queso,0.9876
+Causa Limeña/99_Causa_Limeña.jpg,Causa Limeña,Causa Limeña,Choclo con Queso,Ceviche,0.59
+Ceviche/01_Ceviche.jpg,Ceviche,Ceviche,Chicharron de Mariscos,Choritos a la Chalaca,0.3427
+Ceviche/08_Ceviche.jpg,Ceviche,Ceviche,Tacu Tacu,Arroz Tapado,0.468
+Ceviche/10_Ceviche.jpg,Ceviche,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.3989
+Ceviche/11_Ceviche.jpg,Ceviche,Ceviche,Aji de Gallina,Causa Limeña,0.4669
+Ceviche/17_Ceviche.jpg,Ceviche,Aji de Gallina,Papa Rellena,Choritos a la Chalaca,0.2007
+Ceviche/55_Ceviche.jpg,Ceviche,Papa Rellena,Choritos a la Chalaca,Humitas,0.147
+Ceviche/56_Ceviche.jpg,Ceviche,Pulpo al Olivo,Aji de Gallina,Pollo al horno con puré,0.5718
+Ceviche/57_Ceviche.jpg,Ceviche,Aji de Gallina,Pollo al horno con puré,Ceviche,0.1753
+Ceviche/58_Ceviche.jpg,Ceviche,Aji de Gallina,Choritos a la Chalaca,Caldo de Gallina,0.5699
+Ceviche/62_Ceviche.jpg,Ceviche,Ceviche,Escabeche,Aji de Gallina,0.1504
+Ceviche/66_Ceviche.jpg,Ceviche,Pulpo al Olivo,Chicharron de Mariscos,Chicharron de cerdo,0.1854
+Ceviche/67_Ceviche.jpg,Ceviche,Ceviche,Tacu Tacu,Cau Cau,0.1106
+Ceviche/69_Ceviche.jpg,Ceviche,Tacu Tacu,Pulpo al Olivo,Choritos a la Chalaca,0.2173
+Ceviche/71_Ceviche.jpg,Ceviche,Ceviche,Pulpo al Olivo,Tacu Tacu,0.2377
+Ceviche/83_Ceviche.jpg,Ceviche,Aguadito,Escabeche,Patasca,0.1208
+Chanfainita/02_Chanfainita.jpg,Chanfainita,Arroz Tapado,Arroz Chaufa,Aji de Gallina,0.2871
+Chanfainita/05_Chanfainita.jpg,Chanfainita,Olluquito,Aguadito,Locro,0.1756
+Chanfainita/13_Chanfainita.jpg,Chanfainita,Locro,Picante de cuy,Olluquito,0.3752
+Chanfainita/14_Chanfainita.jpg,Chanfainita,Locro,Olluquito,Sopa a la Minuta,0.4014
+Chanfainita/25_Chanfainita.jpg,Chanfainita,Humitas,Olluquito,Cau Cau,0.1647
+Chanfainita/26_Chanfainita.jpg,Chanfainita,Sopa a la Minuta,Tallarin Saltado,Humitas,0.4939
+Chanfainita/46_Chanfainita.jpg,Chanfainita,Bisteck a lo Pobre,Olluquito,Sopa a la Minuta,0.3689
+Chanfainita/52_Chanfainita.jpg,Chanfainita,Pulpo al Olivo,Picante de cuy,Aguadito,0.1712
+Chanfainita/54_Chanfainita.jpg,Chanfainita,Arroz Tapado,Tacu Tacu,Olluquito,0.1024
+Chanfainita/55_Chanfainita.jpg,Chanfainita,Arroz con Mariscos,Olluquito,Choritos a la Chalaca,0.3108
+Chanfainita/57_Chanfainita.jpg,Chanfainita,Arroz Chaufa,Arroz Tapado,Aguadito,0.1629
+Chanfainita/58_Chanfainita.jpg,Chanfainita,Olluquito,Humitas,Aguadito,0.1338
+Chanfainita/67_Chanfainita.jpg,Chanfainita,Cau Cau,Arroz Chaufa,Humitas,0.2466
+Chanfainita/81_Chanfainita.jpg,Chanfainita,Tallarin Saltado,Olluquito,Humitas,0.182
+Chanfainita/97_Chanfainita.jpg,Chanfainita,Chicharron de cerdo,Olluquito,Choritos a la Chalaca,0.1374
+Chicharron de Mariscos/05_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pulpo al Olivo,0.9093
+Chicharron de Mariscos/06_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Arroz con Mariscos,Pulpo al Olivo,0.545
+Chicharron de Mariscos/17_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pulpo al Olivo,0.8857
+Chicharron de Mariscos/18_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Pulpo al Olivo,Choritos a la Chalaca,0.7537
+Chicharron de Mariscos/19_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pollo al horno con puré,0.7579
+Chicharron de Mariscos/20_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Pulpo al Olivo,Pollo a la Brasa,0.7344
+Chicharron de Mariscos/21_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pulpo al Olivo,0.8008
+Chicharron de Mariscos/35_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Choritos a la Chalaca,Chanfainita,0.5517
+Chicharron de Mariscos/38_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pollo a la Brasa,0.4083
+Chicharron de Mariscos/46_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Pollo al horno con puré,Chicharron de cerdo,0.67
+Chicharron de Mariscos/47_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Pulpo al Olivo,Chicharron de cerdo,0.7124
+Chicharron de Mariscos/64_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pollo a la Brasa,0.4706
+Chicharron de Mariscos/83_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Pulpo al Olivo,Chicharron de cerdo,0.646
+Chicharron de Mariscos/86_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Tacu Tacu,Chicharron de Mariscos,Chicharron de cerdo,0.1961
+Chicharron de Mariscos/94_Chicharron_Mariscos.jpg,Chicharron de Mariscos,Chicharron de Mariscos,Chicharron de cerdo,Pulpo al Olivo,0.377
+Chicharron de cerdo/03_Chicharron_Cerdo.jpg,Chicharron de cerdo,Chicharron de cerdo,Chicharron de Mariscos,Choritos a la Chalaca,0.4474
+Chicharron de cerdo/07_Chicharron_Cerdo.jpg,Chicharron de cerdo,Anticuchos,Choritos a la Chalaca,Chicharron de cerdo,0.3441
+Chicharron de cerdo/10_Chicharron_Cerdo.jpg,Chicharron de cerdo,Chicharron de cerdo,Choritos a la Chalaca,Olluquito,0.3817
+Chicharron de cerdo/11_Chicharron_Cerdo.jpg,Chicharron de cerdo,Bisteck a lo Pobre,Tallarin Saltado,Choritos a la Chalaca,0.3374
+Chicharron de cerdo/12_Chicharron_Cerdo.jpg,Chicharron de cerdo,Choritos a la Chalaca,Chicharron de cerdo,Olluquito,0.206
+Chicharron de cerdo/17_Chicharron_Cerdo.jpg,Chicharron de cerdo,Sopa a la Minuta,Choritos a la Chalaca,Chicharron de cerdo,0.1579
+Chicharron de cerdo/39_Chicharron_Cerdo.jpg,Chicharron de cerdo,Choritos a la Chalaca,Chanfainita,Anticuchos,0.1976
+Chicharron de cerdo/43_Chicharron_Cerdo.jpg,Chicharron de cerdo,Tallarin Saltado,Lomo Saltado,Chicharron de cerdo,0.5234
+Chicharron de cerdo/48_Chicharron_Cerdo.jpg,Chicharron de cerdo,Chicharron de cerdo,Tallarin Saltado,Choritos a la Chalaca,0.2067
+Chicharron de cerdo/49_Chicharron_Cerdo.jpg,Chicharron de cerdo,Olluquito,Chicharron de cerdo,Papa Rellena,0.1175
+Chicharron de cerdo/83_Chicharron_Cerdo.jpg,Chicharron de cerdo,Choritos a la Chalaca,Olluquito,Lentejitas,0.2911
+Chicharron de cerdo/85_Chicharron_Cerdo.jpg,Chicharron de cerdo,Pollo al horno con puré,Pollo a la Brasa,Aji de Gallina,0.3295
+Chicharron de cerdo/96_Chicharron_Cerdo.jpg,Chicharron de cerdo,Pollo al horno con puré,Pollo a la Brasa,Aji de Gallina,0.2273
+Chicharron de cerdo/98_Chicharron_Cerdo.jpg,Chicharron de cerdo,Choritos a la Chalaca,Chanfainita,Pollo a la Brasa,0.1445
+Chicharron de cerdo/99_Chicharron_Cerdo.jpg,Chicharron de cerdo,Choritos a la Chalaca,Chanfainita,Pollo a la Brasa,0.1994
+Choclo con Queso/01_Choclo_Queso.jpg,Choclo con Queso,Causa Limeña,Carapulcra,Tacu Tacu,0.2195
+Choclo con Queso/02_Choclo_Queso.jpg,Choclo con Queso,Humitas,Tacu Tacu,Aguadito,0.1783
+Choclo con Queso/03_Choclo_Queso.jpg,Choclo con Queso,Aguadito,Humitas,Chanfainita,0.1231
+Choclo con Queso/04_Choclo_Queso.jpg,Choclo con Queso,Tacu Tacu,Ocopa,Aguadito,0.1479
+Choclo con Queso/05_Choclo_Queso.jpg,Choclo con Queso,Tamales,Humitas,Aguadito,0.224
+Choclo con Queso/06_Choclo_Queso.jpg,Choclo con Queso,Tamales,Humitas,Tacu Tacu,0.2125
+Choclo con Queso/12_Choclo_Queso.jpg,Choclo con Queso,Tacu Tacu,Humitas,Aguadito,0.3319
+Choclo con Queso/13_Choclo_Queso.jpg,Choclo con Queso,Humitas,Tamales,Tacu Tacu,0.1179
+Choclo con Queso/16_Choclo_Queso.jpg,Choclo con Queso,Frejoles,Tacu Tacu,Carapulcra,0.1114
+Choclo con Queso/18_Choclo_Queso.jpg,Choclo con Queso,Chanfainita,Olluquito,Picante de cuy,0.1537
+Choclo con Queso/19_Choclo_Queso.jpg,Choclo con Queso,Choclo con Queso,Humitas,Causa Limeña,0.1801
+Choclo con Queso/78_Choclo_Queso.jpg,Choclo con Queso,Causa Limeña,Papa a la Huancaina,Papa Rellena,0.2622
+Choclo con Queso/80_Choclo_Queso.jpg,Choclo con Queso,Choclo con Queso,Tacu Tacu,Rocoto Relleno,0.3654
+Choclo con Queso/91_Choclo_Queso.jpg,Choclo con Queso,Choclo con Queso,Olluquito,Chanfainita,0.2396
+Choclo con Queso/93_Choclo_Queso.jpg,Choclo con Queso,Causa Limeña,Chanfainita,Olluquito,0.1738
+Choritos a la Chalaca/02_Choritos_Chalaca.jpg,Choritos a la Chalaca,Cau Cau,Arroz con Mariscos,Papa a la Huancaina,0.2003
+Choritos a la Chalaca/05_Choritos_Chalaca.jpg,Choritos a la Chalaca,Cau Cau,Arroz con Mariscos,Papa a la Huancaina,0.2119
+Choritos a la Chalaca/06_Choritos_Chalaca.jpg,Choritos a la Chalaca,Cau Cau,Arroz con Mariscos,Patasca,0.2956
+Choritos a la Chalaca/07_Choritos_Chalaca.jpg,Choritos a la Chalaca,Ceviche,Arroz con Mariscos,Pulpo al Olivo,0.1831
+Choritos a la Chalaca/36_Choritos_Chalaca.jpg,Choritos a la Chalaca,Arroz con Mariscos,Tacu Tacu,Arroz Tapado,0.6878
+Choritos a la Chalaca/90_Choritos_Chalaca.jpg,Choritos a la Chalaca,Ceviche,Pulpo al Olivo,Tacu Tacu,0.2719
+Choritos a la Chalaca/98_Choritos_Chalaca.jpg,Choritos a la Chalaca,Ceviche,Cau Cau,Choritos a la Chalaca,0.3092
+Choritos a la Chalaca/99_Choritos_Chalaca.jpg,Choritos a la Chalaca,Cau Cau,Papa a la Huancaina,Ceviche,0.2365
+Choritos a la Chalaca/100_Choritos_Chalaca.jpg,Choritos a la Chalaca,Pulpo al Olivo,Cau Cau,Arroz con Mariscos,0.1873
+Escabeche/13_Escabeche.jpg,Escabeche,Aji de Gallina,Picante de cuy,Chanfainita,0.2035
+Escabeche/14_Escabeche.jpg,Escabeche,Tallarin Saltado,Lomo Saltado,Sopa a la Minuta,0.3172
+Escabeche/47_Escabeche.jpg,Escabeche,Escabeche,Tallarin Saltado,Tacu Tacu,0.4576
+Escabeche/48_Escabeche.jpg,Escabeche,Tallarin Saltado,Ceviche,Choritos a la Chalaca,0.1084
+Escabeche/49_Escabeche.jpg,Escabeche,Choritos a la Chalaca,Ceviche,Chanfainita,0.1103
+Escabeche/50_Escabeche.jpg,Escabeche,Sopa a la Minuta,Choritos a la Chalaca,Picante de cuy,0.1026
+Escabeche/51_Escabeche.jpg,Escabeche,Escabeche,Picante de cuy,Olluquito,0.4273
+Escabeche/52_Escabeche.jpg,Escabeche,Lomo Saltado,Tallarin Saltado,Aji de Gallina,0.2239
+Escabeche/77_Escabeche.jpg,Escabeche,Escabeche,Causa Limeña,Olluquito,0.6627
+Escabeche/78_Escabeche.jpg,Escabeche,Escabeche,Lomo Saltado,Tallarin Saltado,0.7172
+Escabeche/80_Escabeche.jpg,Escabeche,Escabeche,Tallarin Saltado,Sopa a la Minuta,0.6186
+Escabeche/81_Escabeche.jpg,Escabeche,Escabeche,Tallarin Saltado,Lomo Saltado,0.4348
+Escabeche/82_Escabeche.jpg,Escabeche,Escabeche,Tallarin Saltado,Rocoto Relleno,0.5667
+Escabeche/91_Escabeche.jpg,Escabeche,Escabeche,Rocoto Relleno,Humitas,0.9426
+Escabeche/92_Escabeche.jpg,Escabeche,Escabeche,Chicharron de Mariscos,Tallarin Saltado,0.4155
+Frejoles/01_Frejoles.jpg,Frejoles,Arroz Tapado,Arroz Chaufa,Aguadito,0.4091
+Frejoles/02_Frejoles.jpg,Frejoles,Arroz Tapado,Aguadito,Tallarines Verdes,0.2218
+Frejoles/03_Frejoles.jpg,Frejoles,Arroz Tapado,Arroz Chaufa,Aguadito,0.2273
+Frejoles/04_Frejoles.jpg,Frejoles,Aguadito,Choritos a la Chalaca,Chanfainita,0.3074
+Frejoles/08_Frejoles.jpg,Frejoles,Olluquito,Pollo a la Brasa,Chanfainita,0.1123
+Frejoles/09_Frejoles.jpg,Frejoles,Papa Rellena,Patasca,Carapulcra,0.1102
+Frejoles/10_Frejoles.jpg,Frejoles,Aji de Gallina,Pollo a la Brasa,Arroz con Pollo,0.2062
+Humitas/04_Humitas.jpg,Humitas,Causa Limeña,Aji de Gallina,Chanfainita,0.259
+Humitas/07_Humitas.jpg,Humitas,Causa Limeña,Aji de Gallina,Papa Rellena,0.3813
+Humitas/10_Humitas.jpg,Humitas,Causa Limeña,Tamales,Papa Rellena,0.3413
+Humitas/11_Humitas.jpg,Humitas,Causa Limeña,Chanfainita,Tamales,0.2946
+Humitas/15_Humitas.jpg,Humitas,Chanfainita,Causa Limeña,Humitas,0.405
+Humitas/20_Humitas.jpg,Humitas,Choritos a la Chalaca,Causa Limeña,Chanfainita,0.1511
+Humitas/21_Humitas.jpg,Humitas,Causa Limeña,Papa Rellena,Aji de Gallina,0.546
+Humitas/39_Humitas.jpg,Humitas,Tamales,Humitas,Aguadito,0.367
+Humitas/40_Humitas.jpg,Humitas,Humitas,Tamales,Aguadito,0.2652
+Humitas/41_Humitas.jpg,Humitas,Humitas,Tamales,Chanfainita,0.138
+Humitas/48_Humitas.jpg,Humitas,Tamales,Tacu Tacu,Humitas,0.4026
+Humitas/95_Humitas.jpg,Humitas,Humitas,Tamales,Papa Rellena,0.4904
+Humitas/96_Humitas.jpg,Humitas,Humitas,Chanfainita,Choritos a la Chalaca,0.1622
+Humitas/97_Humitas.jpg,Humitas,Tamales,Humitas,Choritos a la Chalaca,0.4555
+Humitas/99_Humitas.jpg,Humitas,Humitas,Papa Rellena,Lentejitas,0.5119
+Lentejitas/01_Lentejitas.jpg,Lentejitas,Bisteck a lo Pobre,Olluquito,Arroz Tapado,0.248
+Lentejitas/03_Lentejitas.jpg,Lentejitas,Olluquito,Aguadito,Papa a la Huancaina,0.1392
+Lentejitas/05_Lentejitas.jpg,Lentejitas,Aji de Gallina,Arroz Chaufa,Choritos a la Chalaca,0.2046
+Lentejitas/06_Lentejitas.jpg,Lentejitas,Arroz Chaufa,Arroz Tapado,Cau Cau,0.6249
+Lentejitas/12_Lentejitas.jpg,Lentejitas,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.3823
+Lentejitas/13_Lentejitas.jpg,Lentejitas,Olluquito,Humitas,Chanfainita,0.1359
+Lentejitas/26_Lentejitas.jpg,Lentejitas,Bisteck a lo Pobre,Olluquito,Choritos a la Chalaca,0.184
+Lentejitas/27_Lentejitas.jpg,Lentejitas,Olluquito,Humitas,Choritos a la Chalaca,0.1517
+Lentejitas/29_Lentejitas.jpg,Lentejitas,Arroz Tapado,Olluquito,Arroz con Pollo,0.183
+Lentejitas/39_Lentejitas.jpg,Lentejitas,Arroz Tapado,Arroz Chaufa,Aguadito,0.2079
+Lentejitas/40_Lentejitas.jpg,Lentejitas,Arroz Tapado,Sopa a la Minuta,Olluquito,0.116
+Lentejitas/47_Lentejitas.jpg,Lentejitas,Arroz con Pollo,Arroz Tapado,Pollo al horno con puré,0.2373
+Lentejitas/48_Lentejitas.jpg,Lentejitas,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.2452
+Lentejitas/50_Lentejitas.jpg,Lentejitas,Cau Cau,Arroz Chaufa,Arroz Tapado,0.1424
+Lentejitas/51_Lentejitas.jpg,Lentejitas,Arroz Chaufa,Sopa a la Minuta,Arroz Tapado,0.1192
+Locro/03_Locro.jpg,Locro,Aji de Gallina,Caldo de Gallina,Sopa a la Minuta,0.2521
+Locro/04_Locro.jpg,Locro,Aji de Gallina,Pollo al horno con puré,Pollo a la Brasa,0.8042
+Locro/05_Locro.jpg,Locro,Aji de Gallina,Caldo de Gallina,Arroz con Pollo,0.7768
+Locro/06_Locro.jpg,Locro,Arroz con Mariscos,Picante de cuy,Arroz con Pollo,0.3002
+Locro/13_Locro.jpg,Locro,Caldo de Gallina,Sopa a la Minuta,Cau Cau,0.1456
+Locro/25_Locro.jpg,Locro,Aji de Gallina,Sopa a la Minuta,Locro,0.7055
+Locro/39_Locro.jpg,Locro,Arroz Chaufa,Arroz Tapado,Locro,0.3519
+Locro/40_Locro.jpg,Locro,Arroz Chaufa,Locro,Arroz Tapado,0.2731
+Locro/52_Locro.jpg,Locro,Locro,Ceviche,Picante de cuy,0.2295
+Locro/57_Locro.jpg,Locro,Picante de cuy,Locro,Rocoto Relleno,0.2224
+Locro/74_Locro.jpg,Locro,Aji de Gallina,Olluquito,Aguadito,0.7588
+Locro/82_Locro.jpg,Locro,Arroz Chaufa,Arroz con Mariscos,Aji de Gallina,0.231
+Locro/83_Locro.jpg,Locro,Aji de Gallina,Arroz con Pollo,Arroz Chaufa,0.271
+Locro/84_Locro.jpg,Locro,Aji de Gallina,Arroz con Pollo,Arroz Chaufa,0.8028
+Locro/100_Locro.jpg,Locro,Aji de Gallina,Cau Cau,Tacu Tacu,0.5957
+Lomo Saltado/03_Lomo_Saltado.jpg,Lomo Saltado,Chicharron de Mariscos,Tallarin Saltado,Chicharron de cerdo,0.2078
+Lomo Saltado/07_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Arroz Tapado,0.6182
+Lomo Saltado/08_Lomo_Saltado.jpg,Lomo Saltado,Tallarin Saltado,Lomo Saltado,Pollo al horno con puré,0.4696
+Lomo Saltado/12_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Olluquito,0.9667
+Lomo Saltado/13_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Bisteck a lo Pobre,0.7946
+Lomo Saltado/15_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Bisteck a lo Pobre,0.9381
+Lomo Saltado/16_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Bisteck a lo Pobre,0.8109
+Lomo Saltado/20_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Anticuchos,0.9242
+Lomo Saltado/21_Lomo_Saltado.jpg,Lomo Saltado,Tallarin Saltado,Lomo Saltado,Arroz Tapado,0.5204
+Lomo Saltado/22_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Arroz con Mariscos,0.6694
+Lomo Saltado/23_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Chicharron de Mariscos,0.4143
+Lomo Saltado/26_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Bisteck a lo Pobre,Tallarin Saltado,0.6291
+Lomo Saltado/27_Lomo_Saltado.jpg,Lomo Saltado,Arroz con Mariscos,Chicharron de Mariscos,Lomo Saltado,0.3663
+Lomo Saltado/42_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Bisteck a lo Pobre,0.7289
+Lomo Saltado/100_Lomo_Saltado.jpg,Lomo Saltado,Lomo Saltado,Tallarin Saltado,Olluquito,0.9334
+Ocopa/01_Ocopa.jpg,Ocopa,Aji de Gallina,Causa Limeña,Cau Cau,0.5078
+Ocopa/05_Ocopa.jpg,Ocopa,Causa Limeña,Aji de Gallina,Tallarines Verdes,0.4542
+Ocopa/16_Ocopa.jpg,Ocopa,Aji de Gallina,Causa Limeña,Papa Rellena,0.8562
+Ocopa/17_Ocopa.jpg,Ocopa,Aji de Gallina,Causa Limeña,Papa Rellena,0.9385
+Ocopa/93_Ocopa.jpg,Ocopa,Papa Rellena,Cau Cau,Tallarines Verdes,0.1688
+Ocopa/94_Ocopa.jpg,Ocopa,Causa Limeña,Tallarines Verdes,Tacu Tacu,0.1864
+Ocopa/96_Ocopa.jpg,Ocopa,Causa Limeña,Cau Cau,Aji de Gallina,0.2176
+Olluquito/01_Olluquito.jpg,Olluquito,Tallarin Saltado,Lomo Saltado,Cau Cau,0.4013
+Olluquito/03_Olluquito.jpg,Olluquito,Arroz Tapado,Choritos a la Chalaca,Arroz Chaufa,0.122
+Olluquito/53_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.5296
+Olluquito/70_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.7349
+Olluquito/72_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Escabeche,0.9076
+Olluquito/74_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.5725
+Olluquito/75_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.7064
+Olluquito/76_Olluquito.jpg,Olluquito,Aji de Gallina,Sopa a la Minuta,Causa Limeña,0.3441
+Olluquito/77_Olluquito.jpg,Olluquito,Aji de Gallina,Sopa a la Minuta,Caldo de Gallina,0.436
+Olluquito/78_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Tallarin Saltado,0.5723
+Olluquito/79_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Tallarin Saltado,0.211
+Olluquito/80_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.948
+Olluquito/81_Olluquito.jpg,Olluquito,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.5783
+Olluquito/82_Olluquito.jpg,Olluquito,Aji de Gallina,Sopa a la Minuta,Causa Limeña,0.8791
+Olluquito/86_Olluquito.jpg,Olluquito,Aji de Gallina,Sopa a la Minuta,Choritos a la Chalaca,0.5357
+Papa Rellena/04_Papa_Rellena.jpg,Papa Rellena,Chanfainita,Choritos a la Chalaca,Humitas,0.2245
+Papa Rellena/08_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Choritos a la Chalaca,Lentejitas,0.2915
+Papa Rellena/10_Papa_Rellena.jpg,Papa Rellena,Choritos a la Chalaca,Papa Rellena,Humitas,0.4785
+Papa Rellena/11_Papa_Rellena.jpg,Papa Rellena,Choritos a la Chalaca,Humitas,Papa Rellena,0.3497
+Papa Rellena/14_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Humitas,Olluquito,0.7339
+Papa Rellena/15_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Humitas,Choritos a la Chalaca,0.5603
+Papa Rellena/20_Papa_Rellena.jpg,Papa Rellena,Rocoto Relleno,Choritos a la Chalaca,Chanfainita,0.1437
+Papa Rellena/24_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Choclo con Queso,Choritos a la Chalaca,0.666
+Papa Rellena/44_Papa_Rellena.jpg,Papa Rellena,Causa Limeña,Papa Rellena,Rocoto Relleno,0.6183
+Papa Rellena/45_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Causa Limeña,Rocoto Relleno,0.1818
+Papa Rellena/54_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Pollo al horno con puré,Tacu Tacu,0.1685
+Papa Rellena/58_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Tacu Tacu,Choritos a la Chalaca,0.4858
+Papa Rellena/59_Papa_Rellena.jpg,Papa Rellena,Pollo al horno con puré,Pollo a la Brasa,Picante de cuy,0.456
+Papa Rellena/95_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Choclo con Queso,Choritos a la Chalaca,0.1869
+Papa Rellena/96_Papa_Rellena.jpg,Papa Rellena,Papa Rellena,Choritos a la Chalaca,Humitas,0.2911
+Papa a la Huancaina/11_Papa_Huancaina.jpg,Papa a la Huancaina,Aji de Gallina,Causa Limeña,Choritos a la Chalaca,0.5084
+Papa a la Huancaina/14_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Tacu Tacu,Choritos a la Chalaca,0.7078
+Papa a la Huancaina/36_Papa_Huancaina.jpg,Papa a la Huancaina,Tacu Tacu,Causa Limeña,Sopa a la Minuta,0.377
+Papa a la Huancaina/37_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Aji de Gallina,Papa Rellena,0.4233
+Papa a la Huancaina/39_Papa_Huancaina.jpg,Papa a la Huancaina,Aji de Gallina,Causa Limeña,Sopa a la Minuta,0.9938
+Papa a la Huancaina/42_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Choritos a la Chalaca,Humitas,0.2033
+Papa a la Huancaina/63_Papa_Huancaina.jpg,Papa a la Huancaina,Aji de Gallina,Causa Limeña,Choritos a la Chalaca,0.6923
+Papa a la Huancaina/65_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Aji de Gallina,Sopa a la Minuta,0.5094
+Papa a la Huancaina/66_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Aji de Gallina,Choclo con Queso,0.8964
+Papa a la Huancaina/67_Papa_Huancaina.jpg,Papa a la Huancaina,Choritos a la Chalaca,Causa Limeña,Cau Cau,0.1736
+Papa a la Huancaina/75_Papa_Huancaina.jpg,Papa a la Huancaina,Aji de Gallina,Causa Limeña,Choritos a la Chalaca,0.7816
+Papa a la Huancaina/78_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Rocoto Relleno,Papa Rellena,0.6396
+Papa a la Huancaina/85_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Choritos a la Chalaca,Aji de Gallina,0.7302
+Papa a la Huancaina/88_Papa_Huancaina.jpg,Papa a la Huancaina,Causa Limeña,Aji de Gallina,Choritos a la Chalaca,0.6184
+Papa a la Huancaina/100_Papa_Huancaina.jpg,Papa a la Huancaina,Aji de Gallina,Causa Limeña,Tacu Tacu,0.584
+Patasca/19_Patasca.jpg,Patasca,Sopa a la Minuta,Caldo de Gallina,Cau Cau,0.1879
+Patasca/44_Patasca.jpg,Patasca,Cau Cau,Papa a la Huancaina,Tacu Tacu,0.2624
+Patasca/51_Patasca.jpg,Patasca,Cau Cau,Sopa a la Minuta,Papa a la Huancaina,0.2126
+Patasca/56_Patasca.jpg,Patasca,Escabeche,Cau Cau,Sopa a la Minuta,0.2096
+Patasca/57_Patasca.jpg,Patasca,Humitas,Olluquito,Aguadito,0.135
+Patasca/58_Patasca.jpg,Patasca,Aguadito,Tacu Tacu,Humitas,0.119
+Picante de cuy/01_Picante_Cuy.jpg,Picante de cuy,Chicharron de cerdo,Anticuchos,Bisteck a lo Pobre,0.4658
+Picante de cuy/04_Picante_Cuy.jpg,Picante de cuy,Humitas,Anticuchos,Chicharron de cerdo,0.1633
+Picante de cuy/09_Picante_Cuy.jpg,Picante de cuy,Bisteck a lo Pobre,Olluquito,Aguadito,0.2599
+Picante de cuy/13_Picante_Cuy.jpg,Picante de cuy,Anticuchos,Chicharron de cerdo,Choritos a la Chalaca,0.4773
+Picante de cuy/31_Picante_Cuy.jpg,Picante de cuy,Choritos a la Chalaca,Papa Rellena,Pollo a la Brasa,0.1946
+Picante de cuy/36_Picante_Cuy.jpg,Picante de cuy,Chicharron de Mariscos,Choritos a la Chalaca,Pulpo al Olivo,0.0954
+Picante de cuy/39_Picante_Cuy.jpg,Picante de cuy,Bisteck a lo Pobre,Choritos a la Chalaca,Pollo a la Brasa,0.3013
+Picante de cuy/49_Picante_Cuy.jpg,Picante de cuy,Bisteck a lo Pobre,Anticuchos,Chicharron de cerdo,0.1517
+Picante de cuy/68_Picante_Cuy.jpg,Picante de cuy,Anticuchos,Bisteck a lo Pobre,Choritos a la Chalaca,0.2402
+Picante de cuy/72_Picante_Cuy.jpg,Picante de cuy,Chicharron de cerdo,Pollo a la Brasa,Pollo al horno con puré,0.2566
+Picante de cuy/75_Picante_Cuy.jpg,Picante de cuy,Chicharron de cerdo,Aguadito,Choritos a la Chalaca,0.2265
+Picante de cuy/78_Picante_Cuy.jpg,Picante de cuy,Chicharron de cerdo,Choritos a la Chalaca,Bisteck a lo Pobre,0.2689
+Picante de cuy/82_Picante_Cuy.jpg,Picante de cuy,Bisteck a lo Pobre,Anticuchos,Chicharron de cerdo,0.3186
+Picante de cuy/84_Picante_Cuy.jpg,Picante de cuy,Pollo a la Brasa,Chicharron de cerdo,Choritos a la Chalaca,0.1718
+Picante de cuy/87_Picante_Cuy.jpg,Picante de cuy,Chicharron de cerdo,Choritos a la Chalaca,Papa Rellena,0.2689
+Pollo a la Brasa/08_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.5989
+Pollo a la Brasa/09_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Chicharron de cerdo,0.6498
+Pollo a la Brasa/10_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Bisteck a lo Pobre,0.3593
+Pollo a la Brasa/14_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Anticuchos,0.7474
+Pollo a la Brasa/15_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Anticuchos,0.6304
+Pollo a la Brasa/16_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Anticuchos,0.5118
+Pollo a la Brasa/23_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Arroz con Pollo,0.3229
+Pollo a la Brasa/24_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.5307
+Pollo a la Brasa/26_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.5375
+Pollo a la Brasa/27_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.5454
+Pollo a la Brasa/28_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Arroz con Pollo,0.4412
+Pollo a la Brasa/50_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Chicharron de Mariscos,0.6438
+Pollo a la Brasa/51_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.6824
+Pollo a la Brasa/57_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo a la Brasa,Pollo al horno con puré,Pulpo al Olivo,0.5179
+Pollo a la Brasa/60_Pollo_A_La_Brasa.jpg,Pollo a la Brasa,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.5691
+Pollo al horno con puré/01_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Aji de Gallina,Pollo al horno con puré,Pollo a la Brasa,0.2817
+Pollo al horno con puré/02_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Aji de Gallina,Pollo a la Brasa,0.2236
+Pollo al horno con puré/15_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Olluquito,Chanfainita,Aguadito,0.1343
+Pollo al horno con puré/22_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Aji de Gallina,Bisteck a lo Pobre,Pollo al horno con puré,0.2428
+Pollo al horno con puré/29_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Aji de Gallina,Pollo al horno con puré,Choritos a la Chalaca,0.2171
+Pollo al horno con puré/50_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Pollo a la Brasa,Aji de Gallina,0.3075
+Pollo al horno con puré/51_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo a la Brasa,Pollo al horno con puré,Olluquito,0.4458
+Pollo al horno con puré/78_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Pollo a la Brasa,Bisteck a lo Pobre,0.4834
+Pollo al horno con puré/79_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Papa Rellena,Choritos a la Chalaca,Bisteck a lo Pobre,0.1311
+Pollo al horno con puré/85_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo a la Brasa,Pollo al horno con puré,Arroz con Pollo,0.5744
+Pollo al horno con puré/86_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.3889
+Pollo al horno con puré/87_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo a la Brasa,Pollo al horno con puré,Choritos a la Chalaca,0.4674
+Pollo al horno con puré/88_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.2405
+Pollo al horno con puré/90_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Pollo a la Brasa,Arroz con Pollo,0.4948
+Pollo al horno con puré/98_Pollo_Horno_Pure.jpg,Pollo al horno con puré,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.504
+Pulpo al Olivo/23_Pulpo_Olivo.jpg,Pulpo al Olivo,Choritos a la Chalaca,Choclo con Queso,Olluquito,0.4156
+Pulpo al Olivo/27_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Tacu Tacu,0.3578
+Pulpo al Olivo/28_Pulpo_Olivo.jpg,Pulpo al Olivo,Choritos a la Chalaca,Chicharron de cerdo,Olluquito,0.3791
+Pulpo al Olivo/42_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Olluquito,0.521
+Pulpo al Olivo/72_Pulpo_Olivo.jpg,Pulpo al Olivo,Pulpo al Olivo,Cau Cau,Choritos a la Chalaca,0.3617
+Pulpo al Olivo/83_Pulpo_Olivo.jpg,Pulpo al Olivo,Pulpo al Olivo,Olluquito,Carapulcra,0.1441
+Pulpo al Olivo/86_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Olluquito,0.505
+Pulpo al Olivo/87_Pulpo_Olivo.jpg,Pulpo al Olivo,Choritos a la Chalaca,Aji de Gallina,Aguadito,0.1311
+Pulpo al Olivo/90_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Causa Limeña,0.2534
+Pulpo al Olivo/91_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Aguadito,0.5018
+Pulpo al Olivo/92_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Aguadito,0.5128
+Pulpo al Olivo/93_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Aji de Gallina,Choritos a la Chalaca,0.6574
+Pulpo al Olivo/94_Pulpo_Olivo.jpg,Pulpo al Olivo,Choclo con Queso,Choritos a la Chalaca,Aguadito,0.2262
+Pulpo al Olivo/95_Pulpo_Olivo.jpg,Pulpo al Olivo,Pulpo al Olivo,Ceviche,Choritos a la Chalaca,0.1888
+Pulpo al Olivo/96_Pulpo_Olivo.jpg,Pulpo al Olivo,Tacu Tacu,Choritos a la Chalaca,Aguadito,0.1238
+Rocoto Relleno/09_Rocoto_Relleno.jpg,Rocoto Relleno,Pulpo al Olivo,Arroz con Mariscos,Pollo al horno con puré,0.3594
+Rocoto Relleno/10_Rocoto_Relleno.jpg,Rocoto Relleno,Pollo a la Brasa,Choritos a la Chalaca,Chanfainita,0.1253
+Rocoto Relleno/25_Rocoto_Relleno.jpg,Rocoto Relleno,Pollo al horno con puré,Chicharron de Mariscos,Arroz con Mariscos,0.1159
+Rocoto Relleno/28_Rocoto_Relleno.jpg,Rocoto Relleno,Papa Rellena,Causa Limeña,Rocoto Relleno,0.2056
+Rocoto Relleno/32_Rocoto_Relleno.jpg,Rocoto Relleno,Papa Rellena,Rocoto Relleno,Choritos a la Chalaca,0.1648
+Rocoto Relleno/35_Rocoto_Relleno.jpg,Rocoto Relleno,Humitas,Pollo al horno con puré,Pollo a la Brasa,0.1712
+Rocoto Relleno/44_Rocoto_Relleno.jpg,Rocoto Relleno,Chanfainita,Papa Rellena,Pollo al horno con puré,0.1792
+Rocoto Relleno/47_Rocoto_Relleno.jpg,Rocoto Relleno,Pollo al horno con puré,Pollo a la Brasa,Bisteck a lo Pobre,0.3508
+Rocoto Relleno/52_Rocoto_Relleno.jpg,Rocoto Relleno,Pollo al horno con puré,Pollo a la Brasa,Chanfainita,0.2078
+Rocoto Relleno/57_Rocoto_Relleno.jpg,Rocoto Relleno,Papa Rellena,Chanfainita,Pollo a la Brasa,0.4144
+Rocoto Relleno/62_Rocoto_Relleno.jpg,Rocoto Relleno,Papa Rellena,Papa a la Huancaina,Causa Limeña,0.212
+Rocoto Relleno/67_Rocoto_Relleno.jpg,Rocoto Relleno,Rocoto Relleno,Chanfainita,Picante de cuy,0.2107
+Rocoto Relleno/79_Rocoto_Relleno.jpg,Rocoto Relleno,Rocoto Relleno,Papa Rellena,Bisteck a lo Pobre,0.2034
+Rocoto Relleno/81_Rocoto_Relleno.jpg,Rocoto Relleno,Papa Rellena,Causa Limeña,Rocoto Relleno,0.1426
+Rocoto Relleno/88_Rocoto_Relleno.jpg,Rocoto Relleno,Escabeche,Pulpo al Olivo,Aji de Gallina,0.1497
+Sopa a la Minuta/20_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Aguadito,Caldo de Gallina,0.7253
+Sopa a la Minuta/21_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Arroz con Mariscos,Choritos a la Chalaca,0.3574
+Sopa a la Minuta/22_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Locro,Picante de cuy,0.4621
+Sopa a la Minuta/23_Sopa_Minuta.jpg,Sopa a la Minuta,Locro,Sopa a la Minuta,Aji de Gallina,0.4562
+Sopa a la Minuta/24_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Olluquito,Caldo de Gallina,0.6249
+Sopa a la Minuta/26_Sopa_Minuta.jpg,Sopa a la Minuta,Aji de Gallina,Sopa a la Minuta,Locro,0.6525
+Sopa a la Minuta/27_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Locro,Aji de Gallina,0.2521
+Sopa a la Minuta/98_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Caldo de Gallina,Papa a la Huancaina,0.5026
+Sopa a la Minuta/99_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Caldo de Gallina,Papa a la Huancaina,0.4528
+Sopa a la Minuta/100_Sopa_Minuta.jpg,Sopa a la Minuta,Sopa a la Minuta,Caldo de Gallina,Pollo al horno con puré,0.7457
+Tacu Tacu/02_Tacu_Tacu.jpg,Tacu Tacu,Arroz Tapado,Arroz con Mariscos,Arroz Chaufa,0.3216
+Tacu Tacu/03_Tacu_Tacu.jpg,Tacu Tacu,Arroz con Pollo,Arroz Tapado,Pollo al horno con puré,0.6652
+Tacu Tacu/04_Tacu_Tacu.jpg,Tacu Tacu,Arroz con Pollo,Arroz Tapado,Arroz Chaufa,0.1897
+Tacu Tacu/06_Tacu_Tacu.jpg,Tacu Tacu,Arroz con Pollo,Arroz Tapado,Arroz con Mariscos,0.3863
+Tacu Tacu/08_Tacu_Tacu.jpg,Tacu Tacu,Arroz con Pollo,Arroz con Mariscos,Arroz Tapado,0.6414
+Tacu Tacu/09_Tacu_Tacu.jpg,Tacu Tacu,Lomo Saltado,Chicharron de cerdo,Pollo al horno con puré,0.1315
+Tacu Tacu/10_Tacu_Tacu.jpg,Tacu Tacu,Pollo al horno con puré,Pollo a la Brasa,Anticuchos,0.1623
+Tacu Tacu/21_Tacu_Tacu.jpg,Tacu Tacu,Chanfainita,Aji de Gallina,Choritos a la Chalaca,0.2153
+Tacu Tacu/23_Tacu_Tacu.jpg,Tacu Tacu,Chanfainita,Choritos a la Chalaca,Aji de Gallina,0.214
+Tacu Tacu/24_Tacu_Tacu.jpg,Tacu Tacu,Aji de Gallina,Chanfainita,Papa Rellena,0.4812
+Tacu Tacu/25_Tacu_Tacu.jpg,Tacu Tacu,Aji de Gallina,Chanfainita,Choritos a la Chalaca,0.6353
+Tacu Tacu/38_Tacu_Tacu.jpg,Tacu Tacu,Chanfainita,Chicharron de cerdo,Choritos a la Chalaca,0.1142
+Tacu Tacu/42_Tacu_Tacu.jpg,Tacu Tacu,Arroz con Pollo,Arroz con Mariscos,Arroz Tapado,0.3785
+Tacu Tacu/75_Tacu_Tacu.jpg,Tacu Tacu,Olluquito,Chanfainita,Choritos a la Chalaca,0.2515
+Tacu Tacu/80_Tacu_Tacu.jpg,Tacu Tacu,Choritos a la Chalaca,Chanfainita,Olluquito,0.1262
+Tallarin Saltado/05_Tallarin_Saltado.jpg,Tallarin Saltado,Tallarin Saltado,Lomo Saltado,Sopa a la Minuta,0.6958
+Tallarin Saltado/06_Tallarin_Saltado.jpg,Tallarin Saltado,Tallarin Saltado,Lomo Saltado,Papa a la Huancaina,0.5774
+Tallarines Rojos/01_Tallarines_Rojos.jpg,Tallarines Rojos,Tallarin Saltado,Sopa a la Minuta,Tallarines Rojos,0.5433
+Tallarines Rojos/02_Tallarines_Rojos.jpg,Tallarines Rojos,Tallarin Saltado,Papa a la Huancaina,Sopa a la Minuta,0.5231
+Tallarines Rojos/05_Tallarines_Rojos.jpg,Tallarines Rojos,Tallarin Saltado,Papa a la Huancaina,Choritos a la Chalaca,0.5979
+Tallarines Rojos/17_Tallarines_Rojos.jpg,Tallarines Rojos,Tallarin Saltado,Papa a la Huancaina,Tallarines Rojos,0.5791
+Tallarines Rojos/18_Tallarines_Rojos.jpg,Tallarines Rojos,Carapulcra,Choritos a la Chalaca,Olluquito,0.1431
+Tallarines Rojos/24_Tallarines_Rojos.jpg,Tallarines Rojos,Choritos a la Chalaca,Picante de cuy,Chanfainita,0.1408
+Tallarines Verdes/12_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Aji de Gallina,Bisteck a lo Pobre,0.1743
+Tallarines Verdes/13_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Papa a la Huancaina,Rocoto Relleno,0.4108
+Tallarines Verdes/15_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Papa a la Huancaina,Papa Rellena,0.2147
+Tallarines Verdes/16_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Tacu Tacu,Papa Rellena,0.7629
+Tallarines Verdes/17_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Carapulcra,Frejoles,0.3731
+Tallarines Verdes/18_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Frejoles,Carapulcra,0.133
+Tallarines Verdes/19_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Carapulcra,Papa a la Huancaina,0.6314
+Tallarines Verdes/22_Tallarines_Verdes.jpg,Tallarines Verdes,Pollo al horno con puré,Pollo a la Brasa,Tallarines Verdes,0.5281
+Tallarines Verdes/25_Tallarines_Verdes.jpg,Tallarines Verdes,Bisteck a lo Pobre,Olluquito,Papa a la Huancaina,0.4416
+Tallarines Verdes/27_Tallarines_Verdes.jpg,Tallarines Verdes,Pollo al horno con puré,Pollo a la Brasa,Tallarines Verdes,0.2182
+Tallarines Verdes/28_Tallarines_Verdes.jpg,Tallarines Verdes,Tallarines Verdes,Choritos a la Chalaca,Olluquito,0.2362
+Tallarines Verdes/29_Tallarines_Verdes.jpg,Tallarines Verdes,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.1523
+Tallarines Verdes/30_Tallarines_Verdes.jpg,Tallarines Verdes,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.3132
+Tallarines Verdes/31_Tallarines_Verdes.jpg,Tallarines Verdes,Pollo a la Brasa,Pollo al horno con puré,Tallarines Verdes,0.2332
+Tallarines Verdes/33_Tallarines_Verdes.jpg,Tallarines Verdes,Pollo al horno con puré,Pollo a la Brasa,Choritos a la Chalaca,0.2987
+Tamales/10_Tamales.jpg,Tamales,Tamales,Humitas,Ocopa,0.3812
+Tamales/17_Tamales.jpg,Tamales,Tamales,Humitas,Chanfainita,0.2404
+Tamales/26_Tamales.jpg,Tamales,Tamales,Humitas,Choritos a la Chalaca,0.5947
+Tamales/27_Tamales.jpg,Tamales,Tamales,Humitas,Frejoles,0.678
+Tamales/31_Tamales.jpg,Tamales,Humitas,Tamales,Papa Rellena,0.1978
+Tamales/32_Tamales.jpg,Tamales,Humitas,Tamales,Tacu Tacu,0.2888
+Tamales/40_Tamales.jpg,Tamales,Tamales,Humitas,Choritos a la Chalaca,0.3732
+Tamales/45_Tamales.jpg,Tamales,Tamales,Aji de Gallina,Causa Limeña,0.3591
+Tamales/49_Tamales.jpg,Tamales,Tamales,Humitas,Chanfainita,0.5244
+Tamales/60_Tamales.jpg,Tamales,Papa Rellena,Choritos a la Chalaca,Humitas,0.1948
+Tamales/67_Tamales.jpg,Tamales,Humitas,Choritos a la Chalaca,Tamales,0.221
+Tamales/68_Tamales.jpg,Tamales,Tamales,Choclo con Queso,Humitas,0.2244
+Tamales/78_Tamales.jpg,Tamales,Tamales,Humitas,Choritos a la Chalaca,0.3339
+Tamales/80_Tamales.jpg,Tamales,Tamales,Humitas,Choritos a la Chalaca,0.3881
+Tamales/81_Tamales.jpg,Tamales,Tamales,Humitas,Choritos a la Chalaca,0.4328
