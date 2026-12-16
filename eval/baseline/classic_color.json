@@ -1,0 +1,27 @@
+{
+  "features": "HSV colour histogram (16, 4, 4), square root",
+  "classifier": "logistic regression",
+  "grouped_split": {
+    "C": 0.1,
+    "validation_top1": 0.46083788706739526,
+    "test_n": 520,
+    "test_top1": 0.4596153846153846,
+    "test_top1_ci95": [
+      0.4173076923076923,
+      0.5038461538461538
+    ],
+    "test_macro_f1": 0.42928935733109197
+  },
+  "random_split": {
+    "C": 0.1,
+    "validation_top1": 0.6783333333333333,
+    "test_n": 600,
+    "test_top1": 0.695,
+    "test_top1_ci95": [
+      0.6566666666666666,
+      0.7316666666666667
+    ],
+    "test_macro_f1": 0.6944448208697221
+  },
+  "inflation_top1": 0.23538461538461536
+}
