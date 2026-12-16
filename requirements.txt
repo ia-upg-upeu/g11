@@ -1,12 +1,9 @@
-# Mínimo para la plantilla (las pruebas solo necesitan pytest)
+# Pruebas (CI): solo pytest
 pytest>=8
-requests>=2.31
-gradio>=4.0
-# Descomenten según el proyecto:
-# torch
-# transformers
-# peft
-# datasets
-# accelerate
-# bitsandbytes
-# sentence-transformers
+# Preparación de datos y líneas base. Versiones usadas en los resultados reportados.
+# En Windows con GPU NVIDIA: pip install torch --index-url https://download.pytorch.org/whl/cu126
+numpy==2.4.4
+pillow==12.2.0
+scikit-learn==1.10.0
+torch==2.14.1
+transformers==5.27.1
