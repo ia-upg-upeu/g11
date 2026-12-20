@@ -1,0 +1,200 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "method": "logistic regression on frozen image features",
+  "seed": 42,
+  "n_train": 2931,
+  "n_validation": 549,
+  "trained_parameters": 20520,
+  "chosen_C": 300,
+  "sweep": [
+    {
+      "C": 0.1,
+      "train_top1": 0.919481405663596,
+      "validation_top1": 0.7668488160291439
+    },
+    {
+      "C": 0.3,
+      "train_top1": 0.9754350051177073,
+      "validation_top1": 0.8761384335154827
+    },
+    {
+      "C": 1,
+      "train_top1": 0.9890822244967588,
+      "validation_top1": 0.8943533697632058
+    },
+    {
+      "C": 3,
+      "train_top1": 0.9924940293415216,
+      "validation_top1": 0.9089253187613844
+    },
+    {
+      "C": 10,
+      "train_top1": 0.9969293756397134,
+      "validation_top1": 0.9198542805100182
+    },
+    {
+      "C": 30,
+      "train_top1": 1.0,
+      "validation_top1": 0.9198542805100182
+    },
+    {
+      "C": 100,
+      "train_top1": 1.0,
+      "validation_top1": 0.9180327868852459
+    },
+    {
+      "C": 300,
+      "train_top1": 1.0,
+      "validation_top1": 0.9234972677595629
+    },
+    {
+      "C": 1000,
+      "train_top1": 1.0,
+      "validation_top1": 0.912568306010929
+    }
+  ],
+  "feature_seconds": 1.9,
+  "fit_seconds": 3.8,
+  "test": {
+    "n": 520,
+    "top1": 0.9346153846153846,
+    "top1_ci95": [
+      0.9134615384615384,
+      0.9557692307692308
+    ],
+    "top3": 0.9769230769230769,
+    "top5": 0.9903846153846154,
+    "macro_f1": 0.9228840233688963,
+    "mean_confidence_correct": 0.9315336946352029,
+    "mean_confidence_wrong": 0.5802208921488594,
+    "confusions": [
+      [
+        "Ocopa",
+        "Papa a la huancaína",
+        3
+      ],
+      [
+        "Sopa a la minuta",
+        "Caldo de gallina",
+        3
+      ],
+      [
+        "Tacu tacu",
+        "Lentejitas",
+        3
+      ],
+      [
+        "Arroz con mariscos",
+        "Arroz chaufa",
+        2
+      ],
+      [
+        "Carapulcra",
+        "Lentejitas",
+        2
+      ],
+      [
+        "Cau cau",
+        "Chanfainita",
+        2
+      ],
+      [
+        "Pollo al horno con puré",
+        "Ají de gallina",
+        2
+      ],
+      [
+        "Ají de gallina",
+        "Olluquito",
+        1
+      ],
+      [
+        "Arroz chaufa",
+        "Lentejitas",
+        1
+      ],
+      [
+        "Carapulcra",
+        "Chanfainita",
+        1
+      ],
+      [
+        "Cau cau",
+        "Locro",
+        1
+      ],
+      [
+        "Cau cau",
+        "Olluquito",
+        1
+      ]
+    ],
+    "recall_per_class": {
+      "Aguadito": 1.0,
+      "Ají de gallina": 0.9333333333333333,
+      "Anticuchos": 1.0,
+      "Arroz chaufa": 0.9230769230769231,
+      "Arroz tapado": 1.0,
+      "Arroz con mariscos": 0.8571428571428571,
+      "Arroz con pollo": 1.0,
+      "Bistec a lo pobre": 1.0,
+      "Caldo de gallina": 1.0,
+      "Carapulcra": 0.625,
+      "Cau cau": 0.6,
+      "Causa limeña": 1.0,
+      "Ceviche": 0.9333333333333333,
+      "Chanfainita": 0.8666666666666667,
+      "Chicharrón de mariscos": 1.0,
+      "Chicharrón de cerdo": 1.0,
+      "Choclo con queso": 1.0,
+      "Choritos a la chalaca": 1.0,
+      "Escabeche": 1.0,
+      "Frejoles": 0.5714285714285714,
+      "Humitas": 1.0,
+      "Lentejitas": 1.0,
+      "Locro": 1.0,
+      "Lomo saltado": 0.8,
+      "Ocopa": 0.5714285714285714,
+      "Olluquito": 1.0,
+      "Papa rellena": 0.9333333333333333,
+      "Papa a la huancaína": 0.9333333333333333,
+      "Patasca": 1.0,
+      "Picante de cuy": 1.0,
+      "Pollo a la brasa": 1.0,
+      "Pollo al horno con puré": 0.8666666666666667,
+      "Pulpo al olivo": 1.0,
+      "Rocoto relleno": 1.0,
+      "Sopa a la minuta": 0.7,
+      "Tacu tacu": 0.7333333333333333,
+      "Tallarín saltado": 1.0,
+      "Tallarines rojos": 1.0,
+      "Tallarines verdes": 1.0,
+      "Tamales": 1.0
+    }
+  },
+  "vs_zero_shot": {
+    "top1_difference": 0.49423076923076925,
+    "ci95": [
+      0.4480769230769231,
+      0.5384615384615384
+    ],
+    "fixed": 267,
+    "broken": 10,
+    "both_wrong": 24
+  },
+  "vs_classic_color": {
+    "top1_difference": 0.475,
+    "ci95": [
+      0.4269230769230769,
+      0.5192307692307693
+    ],
+    "fixed": 251,
+    "broken": 4,
+    "both_wrong": 30
+  },
+  "seafood_hidden": {
+    "n": 68,
+    "zero_shot": 23,
+    "linear_probe": 2
+  }
+}

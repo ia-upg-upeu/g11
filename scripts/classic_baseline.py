@@ -5,7 +5,8 @@ It is trained on the training split and evaluated twice: with the grouped split
 a random split inflates the result.
 
 Usage: python scripts/classic_baseline.py
-Output: eval/baseline/classic_color.json
+Outputs: eval/baseline/classic_color.json and classic_color_test.csv;
+         data/processed/color_classifier.npz (classifier weights, not versioned).
 """
 import csv
 import json
@@ -14,27 +15,19 @@ import warnings
 from pathlib import Path
 
 import numpy as np
-from PIL import Image
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 
 warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn: C renamed to alpha
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+from project.color import BINS, color_histogram  # noqa: E402
 from project.evaluation import accuracy, bootstrap_ci, macro_f1  # noqa: E402
 from project.labels import CLASSES  # noqa: E402
 
 RAW = ROOT / "data" / "raw" / "Dataset PeruFoodNet"
 CACHE = ROOT / "data" / "processed" / "color_hist.npy"
-BINS = (16, 4, 4)  # hue, saturation, value
-
-
-def color_histogram(path):
-    with Image.open(path) as im:
-        hsv = np.asarray(im.convert("RGB").resize((256, 256)).convert("HSV")).reshape(-1, 3)
-    hist, _ = np.histogramdd(hsv, bins=BINS, range=((0, 256),) * 3)
-    hist = hist.flatten()
-    return np.sqrt(hist / hist.sum())
+WEIGHTS = ROOT / "data" / "processed" / "color_classifier.npz"
 
 
 def evaluate(features, rows, column):
@@ -54,7 +47,7 @@ def evaluate(features, rows, column):
     hits = [p == r for p, r in zip(preds, refs)]
     return {"C": c, "validation_top1": val_acc, "test_n": len(refs), "test_top1": accuracy(preds, refs),
             "test_top1_ci95": bootstrap_ci(hits), "test_macro_f1": macro_f1(preds, refs, CLASSES)}, \
-        [(rows[i]["file"], p) for i, p in zip(idx["test"], preds)]
+        [(rows[i]["file"], p) for i, p in zip(idx["test"], preds)], (scaler, clf)
 
 
 def main():
@@ -66,8 +59,10 @@ def main():
         features = np.stack([color_histogram(RAW / r["file"]) for r in rows])
         np.save(CACHE, features)
 
-    grouped, predictions = evaluate(features, rows, "split")
-    randomized, _ = evaluate(features, rows, "random_split")
+    grouped, predictions, (scaler, clf) = evaluate(features, rows, "split")
+    randomized, _, _ = evaluate(features, rows, "random_split")
+    np.savez(WEIGHTS, mean=scaler.mean_, scale=scaler.scale_, coef=clf.coef_, intercept=clf.intercept_,
+             classes=clf.classes_)
     result = {"features": f"HSV colour histogram {BINS}, square root", "classifier": "logistic regression",
               "grouped_split": grouped, "random_split": randomized,
               "inflation_top1": randomized["test_top1"] - grouped["test_top1"]}
