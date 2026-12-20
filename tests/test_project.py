@@ -68,3 +68,10 @@ def test_published_split_has_no_group_across_splits():
     report = json.loads((ROOT / "eval" / "data_report.json").read_text(encoding="utf-8"))
     for split, n in report["split_counts"].items():
         assert sum(r["split"] == split for r in rows) == n
+
+
+def test_every_dish_has_an_allergen_entry():
+    from project.allergens import ALLERGENS
+    from project.labels import DISHES
+    assert set(ALLERGENS) == set(DISHES)
+    assert all(not set(usual) & set(possible) for usual, possible in ALLERGENS.values())
