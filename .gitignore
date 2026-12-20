@@ -30,3 +30,6 @@ mlruns/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Diapositivas editables con notas de exposición (se publica el PDF)
+docs/presentations/**/*.pptx

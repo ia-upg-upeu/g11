@@ -1,0 +1,254 @@
+{
+  "images": 4000,
+  "classes": 40,
+  "images_per_class": 100,
+  "color_modes": {
+    "RGB": 4000
+  },
+  "short_side_px": {
+    "min": 185,
+    "median": 1200,
+    "max": 3024,
+    "below_224": 4
+  },
+  "exact_duplicate_groups": 0,
+  "grouping": {
+    "adjacent_threshold": 0.88,
+    "near_threshold": 0.93,
+    "adjacent_links": 2294,
+    "near_links": 8530,
+    "groups": 1244,
+    "single_photo_groups": 883,
+    "largest_group": 89,
+    "median_largest_group_per_class": 42
+  },
+  "split_counts": {
+    "train": 2931,
+    "validation": 549,
+    "test": 520
+  },
+  "min_per_class": {
+    "train": 68,
+    "validation": 6,
+    "test": 2
+  },
+  "max_per_class": {
+    "train": 89,
+    "validation": 19,
+    "test": 15
+  },
+  "per_class": {
+    "Aguadito": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Aji de Gallina": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Anticuchos": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Arroz Chaufa": {
+      "train": 68,
+      "validation": 19,
+      "test": 13
+    },
+    "Arroz Tapado": {
+      "train": 83,
+      "validation": 9,
+      "test": 8
+    },
+    "Arroz con Mariscos": {
+      "train": 71,
+      "validation": 15,
+      "test": 14
+    },
+    "Arroz con Pollo": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Bisteck a lo Pobre": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Caldo de Gallina": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Carapulcra": {
+      "train": 83,
+      "validation": 9,
+      "test": 8
+    },
+    "Cau Cau": {
+      "train": 79,
+      "validation": 11,
+      "test": 10
+    },
+    "Causa Limeña": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Ceviche": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Chanfainita": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Chicharron de Mariscos": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Chicharron de cerdo": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Choclo con Queso": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Choritos a la Chalaca": {
+      "train": 81,
+      "validation": 10,
+      "test": 9
+    },
+    "Escabeche": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Frejoles": {
+      "train": 85,
+      "validation": 8,
+      "test": 7
+    },
+    "Humitas": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Lentejitas": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Locro": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Lomo Saltado": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Ocopa": {
+      "train": 86,
+      "validation": 7,
+      "test": 7
+    },
+    "Olluquito": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Papa Rellena": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Papa a la Huancaina": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Patasca": {
+      "train": 88,
+      "validation": 6,
+      "test": 6
+    },
+    "Picante de cuy": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Pollo a la Brasa": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Pollo al horno con puré": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Pulpo al Olivo": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Rocoto Relleno": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Sopa a la Minuta": {
+      "train": 71,
+      "validation": 19,
+      "test": 10
+    },
+    "Tacu Tacu": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Tallarin Saltado": {
+      "train": 89,
+      "validation": 9,
+      "test": 2
+    },
+    "Tallarines Rojos": {
+      "train": 87,
+      "validation": 7,
+      "test": 6
+    },
+    "Tallarines Verdes": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    },
+    "Tamales": {
+      "train": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  "leakage_test_vs_train": {
+    "grouped_split": {
+      ">=0.95": 0.0,
+      ">=0.93": 0.0,
+      ">=0.9": 0.3654
+    },
+    "random_split": {
+      ">=0.95": 0.235,
+      ">=0.93": 0.5183,
+      ">=0.9": 0.8367
+    }
+  }
+}

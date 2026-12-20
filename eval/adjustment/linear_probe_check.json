@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "block": 1,
+      "n_train": 2014,
+      "top1": 0.76125,
+      "dishes_without_training_photos": [
+        "Tallarin Saltado"
+      ]
+    },
+    {
+      "block": 2,
+      "n_train": 2052,
+      "top1": 0.95,
+      "dishes_without_training_photos": []
+    },
+    {
+      "block": 3,
+      "n_train": 1871,
+      "top1": 0.94125,
+      "dishes_without_training_photos": []
+    },
+    {
+      "block": 4,
+      "n_train": 1910,
+      "top1": 0.96,
+      "dishes_without_training_photos": []
+    },
+    {
+      "block": 5,
+      "n_train": 2010,
+      "top1": 0.9,
+      "dishes_without_training_photos": []
+    }
+  ],
+  "n": 4000,
+  "probe_top1": 0.9025,
+  "probe_ci95": [
+    0.89325,
+    0.9115
+  ],
+  "zero_shot_top1_same_photos": 0.415,
+  "official_test_by_similarity": [
+    {
+      "similarity": [
+        -1,
+        0.85
+      ],
+      "n": 45,
+      "probe_top1": 0.5555555555555556,
+      "zero_shot_top1": 0.3333333333333333
+    },
+    {
+      "similarity": [
+        0.85,
+        0.9
+      ],
+      "n": 162,
+      "probe_top1": 0.9197530864197531,
+      "zero_shot_top1": 0.41358024691358025
+    },
+    {
+      "similarity": [
+        0.9,
+        1.01
+      ],
+      "n": 313,
+      "probe_top1": 0.9968051118210862,
+      "zero_shot_top1": 0.4696485623003195
+    }
+  ]
+}
