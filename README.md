@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Grupo** | g11 |
 | **Autor** | Marvin Aguilar (@marvin-aguilar) |
 | **Curso** | Inteligencia Artificial · Especialización en Ciencia de Datos · UPeU · Dr. Marcondes Ricarte |
 | **Cliente** | Ficticio: agencia de turismo gastronómico de Lima |
@@ -12,7 +13,7 @@
 
 Una persona con alergia a los mariscos llega a un restaurante peruano y ve un plato que no conoce. La idea de PlatoSeguro es recibir una foto del plato, decir qué plato es (con tres opciones y su nivel de confianza) y avisar qué ingredientes que suelen causar alergia lleva normalmente ese plato, siempre con la indicación de confirmarlo con el restaurante.
 
-En el CP1 definí el problema, el cliente y el artículo base. En el CP2 preparé las 4 000 fotos de PeruFoodNet sin trampas (descubrí que muchas son el mismo plato fotografiado varias veces) y medí cuánto acierta CLIP, un modelo que reconoce imágenes sin entrenamiento previo: **44 % en el primer intento y 64 % entre sus cinco primeras opciones**, frente al 2,5 % que daría el azar.
+En el CP1 definí el problema, el cliente y el artículo base. En el CP2 preparé las 4 000 fotos de PeruFoodNet sin trampas (descubrí que muchas son el mismo plato fotografiado varias veces) y medí cuánto acierta CLIP, un modelo que reconoce imágenes sin entrenamiento previo: **44 % en el primer intento y 64 % entre sus cinco primeras opciones**, frente al 2,5 % que daría el azar. Con un primer ajuste (un clasificador sencillo entrenado sobre CLIP) el acierto en las mismas fotos de prueba sube a **93,5 %**.
 
 ## Mis entregas
 
@@ -20,7 +21,7 @@ En el CP1 definí el problema, el cliente y el artículo base. En el CP2 prepar�
 |---|---|---|
 | **CP1**: problema, cliente y artículo base | Problema, cliente, métricas, PEAS, artículo base y viabilidad | [Sección 1](#1-problema-y-cliente-cp1) · [Sección 2](#2-artículo-científico-base-cp1) · [Decisiones](docs/decisions.md) · [Diapositivas](docs/presentations/cp1/cp1-problema-cliente-y-articulo.pdf) · [Informe PDF](docs/presentations/cp1/informe-cp1.pdf) · [Informe Word](docs/presentations/cp1/informe-cp1.docx) |
 | **CP2**: datos y línea base | Datos sin fuga, línea base medida y análisis de errores | [Sección 3](#3-datos-cp2) · [Sección 4](#4-línea-base-cp2) · [Detalle de los datos](data/README.md) · [Experimentos](docs/experiments.md) · [Diapositivas](docs/presentations/cp2/cp2-datos-y-linea-base.pdf) · [Informe PDF](docs/presentations/cp2/informe-cp2.pdf) · [Informe Word](docs/presentations/cp2/informe-cp2.docx) |
-| **Artículo base**: CLIP | Idea, método, resultados, análisis crítico y relación con PlatoSeguro | [Diapositivas](docs/presentations/articulo-base/articulo-base-clip.pdf) · [Sección 2](#2-artículo-científico-base-cp1) |
+| **Artículo base**: CLIP | Idea, método, resultados, análisis crítico, relación con PlatoSeguro y primer ajuste | [Diapositivas](docs/presentations/articulo-base/articulo-base-clip.pdf) · [Sección 2](#2-artículo-científico-base-cp1) |
 
 ## 1. Problema y cliente (CP1)
 
@@ -79,8 +80,8 @@ Elegí los dos valores revisando a ojo pares de fotos: con 0,95 todavía quedaba
 
 | Partición | Fotos | Por plato (mín.–máx.) | Uso |
 |---|---|---|---|
-| Entrenamiento | 2 931 | 68–89 | Entrenar el método clásico de referencia |
-| Validación | 549 | 6–19 | Elegir modelo y plantilla |
+| Entrenamiento | 2 931 | 68–89 | Entrenar el método clásico de referencia y el primer ajuste |
+| Validación | 549 | 6–19 | Elegir modelo, plantilla y regularización del ajuste |
 | Prueba | 520 | 2–15 | Medición final, una vez por configuración |
 
 **Comprobación de fuga:** proporción de fotos de prueba que tienen una foto muy parecida del mismo plato en entrenamiento.
@@ -149,6 +150,38 @@ Elegí 12 errores al azar (semilla 7) entre los 306 de validación y los revisé
 
 En **3 de los 12 errores**, el plato propuesto no lleva habitualmente pescado ni mariscos, aunque el plato real sí: pulpo al olivo → choclo con queso, arroz con mariscos → arroz chaufa y ceviche → papa a la huancaína. Las confusiones más frecuentes en prueba son humitas → tamales (13) y pulpo al olivo → choclo con queso (13).
 
+### Primer ajuste: clasificador lineal sobre CLIP
+
+El artículo base muestra que entrenar un clasificador simple sobre las características de CLIP mejora su resultado (sección 3.2). Apliqué esa idea: CLIP ViT-B/16 queda congelado, convierte cada foto en 512 números y una regresión logística aprende a cuál de los 40 platos corresponden.
+
+- **Entrenamiento:** 2 931 fotos; 20 520 parámetros entrenados; semilla 42.
+- **Hiperparámetro:** probé nueve valores de C y elegí C = 300 por acierto en validación (92,3 %). Entre C = 10 y C = 300 la validación casi no cambia (91,8 % a 92,3 %).
+- **Prueba:** las mismas 520 fotos y métricas de la línea base.
+
+| Modelo | Top-1 [IC 95 %] | Top-3 | Top-5 | F1 macro |
+|---|---|---|---|---|
+| Línea base: CLIP ViT-B/16 sin entrenar | 44,0 % [40,0; 48,3] | 57,3 % | 64,0 % | 0,35 |
+| Primer ajuste: CLIP ViT-B/16 + clasificador lineal | **93,5 % [91,3; 95,6]** | **97,7 %** | **99,0 %** | **0,92** |
+| Diferencia | +49,4 puntos [44,8; 53,8] | +40,4 | +35,0 | +0,57 |
+
+**Lectura**
+- El ajuste corrige 267 fotos, empeora 10 y en 24 fallan los dos modelos.
+- No basta con tener fotos de entrenamiento: el histograma de color, entrenado con las mismas fotos, se queda en 46,0 %.
+- **Errores que ocultan pescado o mariscos:** de 68 fotos de cinco platos marinos (ceviche, arroz con mariscos, chicharrón de mariscos, choritos a la chalaca y pulpo al olivo), la línea base propone un plato no marino en 23 y el ajuste en 2, ambas de arroz con mariscos confundido con arroz chaufa.
+- **Corregidos:** pulpo al olivo (antes, choclo con queso) y ocopa (antes, rocoto relleno). **Persistentes:** ocopa → papa a la huancaína y sopa a la minuta → caldo de gallina, platos muy parecidos a la vista.
+- El acierto en entrenamiento es 100 % y en validación 92,3 %: hay una brecha de sobreajuste moderada.
+
+**Prueba más exigente** ([`eval/adjustment/linear_probe_check.json`](eval/adjustment/linear_probe_check.json)). Como las fotos vienen de pocos hogares, comprobé si el resultado depende de que la prueba se parezca al entrenamiento:
+
+| Comprobación | Fotos | Sin entrenar | Primer ajuste |
+|---|---|---|---|
+| Cinco bloques de fotos consecutivas por plato, cada uno evaluado sin haberlo visto | 4 000 | 41,5 % | 90,3 % |
+| Prueba oficial, similitud con entrenamiento de 0,90 o más | 313 | 47,0 % | 99,7 % |
+| Prueba oficial, similitud de 0,85 a 0,90 | 162 | 41,4 % | 92,0 % |
+| Prueba oficial, similitud menor de 0,85 | 45 | 33,3 % | 55,6 % |
+
+La mejora se mantiene con bloques completos, pero el ajuste falla casi la mitad de las veces en las fotos menos parecidas a las de entrenamiento. Con fotos de otros restaurantes, vajillas o cámaras el acierto puede ser menor que 93,5 %.
+
 Registro completo de experimentos en [`docs/experiments.md`](docs/experiments.md) y decisiones en [`docs/decisions.md`](docs/decisions.md).
 
 ## 5. Cómo ejecutar
@@ -162,8 +195,13 @@ python scripts/run_baseline.py --split validation
 python scripts/run_baseline.py --split test
 python scripts/classic_baseline.py       # referencia clásica, con partición agrupada y al azar
 python scripts/compare_baselines.py      # comparación pareada en prueba
+python scripts/train_linear_probe.py     # primer ajuste: clasificador lineal sobre CLIP
+python scripts/check_linear_probe.py     # prueba exigente del ajuste
+python app/app.py                        # demostración local en http://127.0.0.1:7860
 python -m pytest -q                      # pruebas rápidas (no requieren GPU ni datos)
 ```
+
+**Demostración:** `app/app.py` abre una página en el navegador donde se elige una foto y se muestran los tres platos más probables, su confianza y los alérgenos habituales de cada uno ([`src/project/allergens.py`](src/project/allergens.py)). Si la confianza es menor de 60 %, avisa que no está seguro y reúne los alérgenos de las tres opciones. Otra pestaña compara en vivo, con fotos de prueba al azar o con una foto propia, el histograma de color, CLIP sin entrenar y CLIP con el ajuste; la tercera muestra los 40 platos con su acierto. Funciona en la computadora local y no guarda ni envía las fotos. La lista de alérgenos se basa en la receta habitual y no garantiza que un plato sea seguro.
 
 La línea base completa (validación y prueba, cuatro configuraciones) tarda unos 6 minutos en una RTX 3050 de 4 GB.
 
@@ -173,5 +211,5 @@ La línea base completa (validación y prueba, cuatro configuraciones) tarda uno
 - **Modelos:** CLIP ViT-B/32 y ViT-B/16 de OpenAI (licencia MIT), descargados desde Hugging Face.
 - **Bibliotecas:** PyTorch, Transformers, scikit-learn, NumPy y Pillow.
 - **Plantilla:** estructura del repositorio y flujo de trabajo del curso (Dr. Marcondes Ricarte).
-- **Desarrollo propio:** agrupamiento por sesión y partición sin fuga, comprobación de fuga, evaluación de la línea base, referencia clásica, comparación pareada y análisis de errores.
+- **Desarrollo propio:** agrupamiento por sesión y partición sin fuga, comprobación de fuga, evaluación de la línea base, referencia clásica, comparación pareada, primer ajuste con su prueba exigente y análisis de errores.
 - **Código:** licencia MIT (ver [`LICENSE`](LICENSE)).

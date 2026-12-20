@@ -15,3 +15,5 @@ Aquí registro las decisiones del proyecto, las alternativas que consideré y el
 | 2026-12-16 | Elegir la configuración por acierto top-1 en validación: ViT-B/16 con «a type of Peruvian food» | Elegir por top-3 (ganaría ViT-B/32) | El top-1 es la respuesta principal que ve el usuario; la prueba se mide una sola vez por configuración |
 | 2026-12-16 | Referencia clásica: histograma de color + regresión logística | Ninguna referencia entrenada | Muestra cuánto se puede lograr sin aprendizaje profundo y permite medir cuánto infla una partición al azar |
 | 2026-12-16 | Conservar las 4 fotos de menos de 224 píxeles | Eliminarlas | CLIP redimensiona todas las fotos a 224 píxeles y las cuatro se reconocen a simple vista |
+| 2026-12-19 | Primer ajuste: clasificador lineal sobre CLIP ViT-B/16 congelado | Ajuste fino completo; LoRA | Es el método que evalúa el artículo base, entrena solo 20 520 parámetros y corre en mi equipo en menos de un minuto |
+| 2026-12-19 | Reportar también el acierto por bloques y por similitud con el entrenamiento | Reportar solo la prueba oficial | Las fotos vienen de pocos hogares y un acierto tan alto puede depender de fotos parecidas |
