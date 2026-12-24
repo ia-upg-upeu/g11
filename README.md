@@ -21,7 +21,7 @@ En el CP1 definí el problema, el cliente y el artículo base. En el CP2 prepar�
 |---|---|---|
 | **CP1**: problema, cliente y artículo base | Problema, cliente, métricas, PEAS, artículo base y viabilidad | [Sección 1](#1-problema-y-cliente-cp1) · [Sección 2](#2-artículo-científico-base-cp1) · [Decisiones](docs/decisions.md) · [Diapositivas](docs/presentations/cp1/cp1-problema-cliente-y-articulo.pdf) · [Informe PDF](docs/presentations/cp1/informe-cp1.pdf) · [Informe Word](docs/presentations/cp1/informe-cp1.docx) |
 | **CP2**: datos y línea base | Datos sin fuga, línea base medida y análisis de errores | [Sección 3](#3-datos-cp2) · [Sección 4](#4-línea-base-cp2) · [Detalle de los datos](data/README.md) · [Experimentos](docs/experiments.md) · [Diapositivas](docs/presentations/cp2/cp2-datos-y-linea-base.pdf) · [Informe PDF](docs/presentations/cp2/informe-cp2.pdf) · [Informe Word](docs/presentations/cp2/informe-cp2.docx) |
-| **CP3**: mejora del modelo | Ajuste fino con LoRA, comparación con la línea base y análisis de errores | [Sección 5](#5-mejora-del-modelo-ajuste-fino-con-lora-cp3) · [Experimentos](docs/experiments.md) |
+| **CP3**: mejora del modelo | Ajuste fino con LoRA, comparación con la línea base y análisis de errores | [Sección 5](#5-mejora-del-modelo-ajuste-fino-con-lora-cp3) · [Experimentos](docs/experiments.md) · [Diapositivas](docs/presentations/cp3/cp3-mejora-del-modelo.pdf) |
 | **Artículo base**: CLIP | Idea, método, resultados, análisis crítico, relación con PlatoSeguro y primer ajuste | [Diapositivas](docs/presentations/base-paper.pdf) · [Sección 2](#2-artículo-científico-base-cp1) |
 
 ## 1. Problema y cliente (CP1)
