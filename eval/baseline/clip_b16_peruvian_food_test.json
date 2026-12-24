@@ -1,0 +1,120 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "template": "a photo of {}, a type of Peruvian food.",
+  "split": "test",
+  "n": 520,
+  "top1": 0.4403846153846154,
+  "top1_ci95": [
+    0.4,
+    0.4826923076923077
+  ],
+  "top3": 0.573076923076923,
+  "top5": 0.6403846153846153,
+  "macro_f1": 0.3456844647532331,
+  "mean_confidence_correct": 0.5059097399162413,
+  "mean_confidence_wrong": 0.3012466786038835,
+  "confusions": [
+    [
+      "Humitas",
+      "Tamales",
+      13
+    ],
+    [
+      "Pulpo al olivo",
+      "Choclo con queso",
+      13
+    ],
+    [
+      "Aguadito",
+      "Locro",
+      10
+    ],
+    [
+      "Locro",
+      "Ají de gallina",
+      10
+    ],
+    [
+      "Papa a la huancaína",
+      "Ají de gallina",
+      10
+    ],
+    [
+      "Olluquito",
+      "Ají de gallina",
+      9
+    ],
+    [
+      "Causa limeña",
+      "Ají de gallina",
+      8
+    ],
+    [
+      "Choritos a la chalaca",
+      "Arroz con mariscos",
+      7
+    ],
+    [
+      "Picante de cuy",
+      "Chicharrón de cerdo",
+      7
+    ],
+    [
+      "Chanfainita",
+      "Sopa a la minuta",
+      6
+    ],
+    [
+      "Choclo con queso",
+      "Tamales",
+      6
+    ],
+    [
+      "Lentejitas",
+      "Arroz chaufa",
+      6
+    ]
+  ],
+  "recall_per_class": {
+    "Aguadito": 0.0,
+    "Ají de gallina": 1.0,
+    "Anticuchos": 0.8,
+    "Arroz chaufa": 0.7692307692307693,
+    "Arroz tapado": 0.125,
+    "Arroz con mariscos": 0.9285714285714286,
+    "Arroz con pollo": 0.8666666666666667,
+    "Bistec a lo pobre": 0.9333333333333333,
+    "Caldo de gallina": 0.7333333333333333,
+    "Carapulcra": 0.0,
+    "Cau cau": 0.4,
+    "Causa limeña": 0.0,
+    "Ceviche": 0.4,
+    "Chanfainita": 0.0,
+    "Chicharrón de mariscos": 0.7333333333333333,
+    "Chicharrón de cerdo": 0.8666666666666667,
+    "Choclo con queso": 0.4666666666666667,
+    "Choritos a la chalaca": 0.0,
+    "Escabeche": 0.6666666666666666,
+    "Frejoles": 0.0,
+    "Humitas": 0.0,
+    "Lentejitas": 0.0,
+    "Locro": 0.06666666666666667,
+    "Lomo saltado": 0.8666666666666667,
+    "Ocopa": 0.0,
+    "Olluquito": 0.0,
+    "Papa rellena": 0.4666666666666667,
+    "Papa a la huancaína": 0.0,
+    "Patasca": 0.0,
+    "Picante de cuy": 0.0,
+    "Pollo a la brasa": 0.6,
+    "Pollo al horno con puré": 0.6,
+    "Pulpo al olivo": 0.06666666666666667,
+    "Rocoto relleno": 0.9333333333333333,
+    "Sopa a la minuta": 0.8,
+    "Tacu tacu": 0.0,
+    "Tallarín saltado": 0.0,
+    "Tallarines rojos": 0.5,
+    "Tallarines verdes": 0.7333333333333333,
+    "Tamales": 0.8666666666666667
+  }
+}

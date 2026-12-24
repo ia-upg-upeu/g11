@@ -1,0 +1,11 @@
+{
+  "n": 520,
+  "clip_minus_classic_top1": -0.019230769230769232,
+  "ci95": [
+    -0.08269230769230769,
+    0.04423076923076923
+  ],
+  "clip_right_classic_wrong": 145,
+  "classic_right_clip_wrong": 155,
+  "both_wrong_share": 0.26153846153846155
+}

@@ -1,0 +1,94 @@
+{
+ "run": "aug_lr2e-4",
+ "config": {
+  "rank": 8,
+  "alpha": 16,
+  "lr": 0.0002,
+  "weight_decay": 0.05,
+  "epochs": 8,
+  "batch": 32,
+  "seed": 42,
+  "no_augment": false,
+  "block": null,
+  "augment": true,
+  "targets": "q_proj, v_proj (12 layers)"
+ },
+ "trained_parameters": 315392,
+ "n_train": 2931,
+ "n_check": 549,
+ "check_set": "validation",
+ "train_seconds": 353.8,
+ "peak_gpu_memory_gb": 2.79,
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "history": [
+  {
+   "epoch": 0,
+   "check_top1": 0.4444444444444444,
+   "check_loss": 2.3157854080200195
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.914536712466033,
+   "train_top1": 0.7891483516483516,
+   "check_top1": 0.8925318761384335,
+   "check_loss": 0.3933594226837158,
+   "seconds": 45.3
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.0500226553304346,
+   "train_top1": 0.9883241758241759,
+   "check_top1": 0.9162112932604736,
+   "check_loss": 0.305789053440094,
+   "seconds": 90.5
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.015136837158454479,
+   "train_top1": 0.9965659340659341,
+   "check_top1": 0.9143897996357013,
+   "check_loss": 0.27257734537124634,
+   "seconds": 139.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.010811210136475543,
+   "train_top1": 0.9975961538461539,
+   "check_top1": 0.9326047358834244,
+   "check_loss": 0.24363088607788086,
+   "seconds": 187.1
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.0032621300868833293,
+   "train_top1": 0.9986263736263736,
+   "check_top1": 0.936247723132969,
+   "check_loss": 0.2309396117925644,
+   "seconds": 230.1
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0053262259529879225,
+   "train_top1": 0.9986263736263736,
+   "check_top1": 0.936247723132969,
+   "check_loss": 0.21020357310771942,
+   "seconds": 270.5
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.006858729161459641,
+   "train_top1": 0.9979395604395604,
+   "check_top1": 0.9435336976320583,
+   "check_loss": 0.19536586105823517,
+   "seconds": 311.0
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.005534522193176979,
+   "train_top1": 0.998282967032967,
+   "check_top1": 0.941712204007286,
+   "check_loss": 0.19883820414543152,
+   "seconds": 353.8
+  }
+ ]
+}

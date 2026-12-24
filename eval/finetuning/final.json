@@ -1,0 +1,211 @@
+{
+ "run": "final",
+ "config": {
+  "rank": 8,
+  "alpha": 16,
+  "lr": 0.0002,
+  "weight_decay": 0.05,
+  "epochs": 8,
+  "batch": 32,
+  "seed": 42,
+  "no_augment": false,
+  "block": null,
+  "augment": true,
+  "targets": "q_proj, v_proj (12 layers)"
+ },
+ "trained_parameters": 315392,
+ "n_train": 2931,
+ "n_check": 549,
+ "check_set": "validation",
+ "train_seconds": 291.6,
+ "peak_gpu_memory_gb": 2.79,
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "history": [
+  {
+   "epoch": 0,
+   "check_top1": 0.4444444444444444,
+   "check_loss": 2.3157854080200195
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.914536712466033,
+   "train_top1": 0.7891483516483516,
+   "check_top1": 0.8925318761384335,
+   "check_loss": 0.3933594226837158,
+   "seconds": 35.9
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.0500226553304346,
+   "train_top1": 0.9883241758241759,
+   "check_top1": 0.9162112932604736,
+   "check_loss": 0.305789053440094,
+   "seconds": 72.1
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.015136837158454479,
+   "train_top1": 0.9965659340659341,
+   "check_top1": 0.9143897996357013,
+   "check_loss": 0.27257734537124634,
+   "seconds": 108.6
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.010811210136475543,
+   "train_top1": 0.9975961538461539,
+   "check_top1": 0.9326047358834244,
+   "check_loss": 0.24363088607788086,
+   "seconds": 145.1
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.0032621300868833293,
+   "train_top1": 0.9986263736263736,
+   "check_top1": 0.936247723132969,
+   "check_loss": 0.2309396117925644,
+   "seconds": 181.7
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0053262259529879225,
+   "train_top1": 0.9986263736263736,
+   "check_top1": 0.936247723132969,
+   "check_loss": 0.21020357310771942,
+   "seconds": 218.4
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.006858729161459641,
+   "train_top1": 0.9979395604395604,
+   "check_top1": 0.9435336976320583,
+   "check_loss": 0.19536586105823517,
+   "seconds": 255.0
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.005534522193176979,
+   "train_top1": 0.998282967032967,
+   "check_top1": 0.941712204007286,
+   "check_loss": 0.19883820414543152,
+   "seconds": 291.6
+  }
+ ],
+ "test": {
+  "n": 520,
+  "top1": 0.9384615384615385,
+  "top1_ci95": [
+   0.9173076923076923,
+   0.9576923076923077
+  ],
+  "top3": 0.9884615384615385,
+  "top5": 0.9923076923076923,
+  "macro_f1": 0.9237543607253986,
+  "mean_confidence_correct": 0.9788651612327725,
+  "mean_confidence_wrong": 0.6948008919134736,
+  "confusions": [
+   [
+    "Sopa a la minuta",
+    "Caldo de gallina",
+    4
+   ],
+   [
+    "Carapulcra",
+    "Lentejitas",
+    2
+   ],
+   [
+    "Carapulcra",
+    "Picante de cuy",
+    2
+   ],
+   [
+    "Carapulcra",
+    "Tallarines rojos",
+    2
+   ],
+   [
+    "Cau cau",
+    "Chanfainita",
+    2
+   ],
+   [
+    "Frejoles",
+    "Lentejitas",
+    2
+   ],
+   [
+    "Pollo al horno con puré",
+    "Ají de gallina",
+    2
+   ],
+   [
+    "Arroz tapado",
+    "Ají de gallina",
+    1
+   ],
+   [
+    "Arroz tapado",
+    "Rocoto relleno",
+    1
+   ],
+   [
+    "Arroz con mariscos",
+    "Arroz chaufa",
+    1
+   ],
+   [
+    "Ceviche",
+    "Chicharrón de mariscos",
+    1
+   ],
+   [
+    "Chanfainita",
+    "Cau cau",
+    1
+   ]
+  ],
+  "recall_per_class": {
+   "Aguadito": 1.0,
+   "Ají de gallina": 1.0,
+   "Anticuchos": 1.0,
+   "Arroz chaufa": 1.0,
+   "Arroz tapado": 0.75,
+   "Arroz con mariscos": 0.9285714285714286,
+   "Arroz con pollo": 1.0,
+   "Bistec a lo pobre": 1.0,
+   "Caldo de gallina": 1.0,
+   "Carapulcra": 0.25,
+   "Cau cau": 0.8,
+   "Causa limeña": 1.0,
+   "Ceviche": 0.9333333333333333,
+   "Chanfainita": 0.9333333333333333,
+   "Chicharrón de mariscos": 1.0,
+   "Chicharrón de cerdo": 1.0,
+   "Choclo con queso": 1.0,
+   "Choritos a la chalaca": 1.0,
+   "Escabeche": 1.0,
+   "Frejoles": 0.5714285714285714,
+   "Humitas": 1.0,
+   "Lentejitas": 1.0,
+   "Locro": 0.9333333333333333,
+   "Lomo saltado": 0.8,
+   "Ocopa": 1.0,
+   "Olluquito": 1.0,
+   "Papa rellena": 0.9333333333333333,
+   "Papa a la huancaína": 0.8666666666666667,
+   "Patasca": 1.0,
+   "Picante de cuy": 1.0,
+   "Pollo a la brasa": 0.9333333333333333,
+   "Pollo al horno con puré": 0.8666666666666667,
+   "Pulpo al olivo": 1.0,
+   "Rocoto relleno": 1.0,
+   "Sopa a la minuta": 0.5,
+   "Tacu tacu": 0.9333333333333333,
+   "Tallarín saltado": 1.0,
+   "Tallarines rojos": 1.0,
+   "Tallarines verdes": 1.0,
+   "Tamales": 1.0
+  }
+ }
+}

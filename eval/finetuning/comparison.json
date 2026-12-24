@@ -1,0 +1,652 @@
+{
+ "n_test": 520,
+ "top1": {
+  "zero_shot": 0.4403846153846154,
+  "linear_probe": 0.9346153846153846,
+  "lora": 0.9384615384615385
+ },
+ "lora_vs_zero_shot": {
+  "top1_difference": 0.4980769230769231,
+  "ci95": [
+   0.45384615384615384,
+   0.5423076923076923
+  ],
+  "fixed": 267,
+  "broken": 8,
+  "both_wrong": 24
+ },
+ "lora_vs_linear_probe": {
+  "top1_difference": 0.0038461538461538464,
+  "ci95": [
+   -0.015384615384615385,
+   0.023076923076923078
+  ],
+  "fixed": 14,
+  "broken": 12,
+  "both_wrong": 20
+ },
+ "seafood_hidden": {
+  "n": 68,
+  "zero_shot": 23,
+  "linear_probe": 2,
+  "lora": 1
+ },
+ "by_similarity": [
+  {
+   "similarity": [
+    -1,
+    0.85
+   ],
+   "n": 45,
+   "zero_shot": 0.3333333333333333,
+   "linear_probe": 0.5555555555555556,
+   "lora": 0.6
+  },
+  {
+   "similarity": [
+    0.85,
+    0.9
+   ],
+   "n": 162,
+   "zero_shot": 0.41358024691358025,
+   "linear_probe": 0.9197530864197531,
+   "lora": 0.9320987654320988
+  },
+  {
+   "similarity": [
+    0.9,
+    1.01
+   ],
+   "n": 313,
+   "zero_shot": 0.4696485623003195,
+   "linear_probe": 0.9968051118210862,
+   "lora": 0.9904153354632588
+  }
+ ],
+ "recall_per_dish": [
+  {
+   "dish": "Aguadito",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Ají de gallina",
+   "n": 15,
+   "zero_shot": 1.0,
+   "linear_probe": 0.9333333333333333,
+   "lora": 1.0
+  },
+  {
+   "dish": "Anticuchos",
+   "n": 15,
+   "zero_shot": 0.8,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Arroz chaufa",
+   "n": 13,
+   "zero_shot": 0.7692307692307693,
+   "linear_probe": 0.9230769230769231,
+   "lora": 1.0
+  },
+  {
+   "dish": "Arroz tapado",
+   "n": 8,
+   "zero_shot": 0.125,
+   "linear_probe": 1.0,
+   "lora": 0.75
+  },
+  {
+   "dish": "Arroz con mariscos",
+   "n": 14,
+   "zero_shot": 0.9285714285714286,
+   "linear_probe": 0.8571428571428571,
+   "lora": 0.9285714285714286
+  },
+  {
+   "dish": "Arroz con pollo",
+   "n": 15,
+   "zero_shot": 0.8666666666666667,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Bistec a lo pobre",
+   "n": 15,
+   "zero_shot": 0.9333333333333333,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Caldo de gallina",
+   "n": 15,
+   "zero_shot": 0.7333333333333333,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Carapulcra",
+   "n": 8,
+   "zero_shot": 0.0,
+   "linear_probe": 0.625,
+   "lora": 0.25
+  },
+  {
+   "dish": "Cau cau",
+   "n": 10,
+   "zero_shot": 0.4,
+   "linear_probe": 0.6,
+   "lora": 0.8
+  },
+  {
+   "dish": "Causa limeña",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Ceviche",
+   "n": 15,
+   "zero_shot": 0.4,
+   "linear_probe": 0.9333333333333333,
+   "lora": 0.9333333333333333
+  },
+  {
+   "dish": "Chanfainita",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 0.8666666666666667,
+   "lora": 0.9333333333333333
+  },
+  {
+   "dish": "Chicharrón de mariscos",
+   "n": 15,
+   "zero_shot": 0.7333333333333333,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Chicharrón de cerdo",
+   "n": 15,
+   "zero_shot": 0.8666666666666667,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Choclo con queso",
+   "n": 15,
+   "zero_shot": 0.4666666666666667,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Choritos a la chalaca",
+   "n": 9,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Escabeche",
+   "n": 15,
+   "zero_shot": 0.6666666666666666,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Frejoles",
+   "n": 7,
+   "zero_shot": 0.0,
+   "linear_probe": 0.5714285714285714,
+   "lora": 0.5714285714285714
+  },
+  {
+   "dish": "Humitas",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Lentejitas",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Locro",
+   "n": 15,
+   "zero_shot": 0.06666666666666667,
+   "linear_probe": 1.0,
+   "lora": 0.9333333333333333
+  },
+  {
+   "dish": "Lomo saltado",
+   "n": 15,
+   "zero_shot": 0.8666666666666667,
+   "linear_probe": 0.8,
+   "lora": 0.8
+  },
+  {
+   "dish": "Ocopa",
+   "n": 7,
+   "zero_shot": 0.0,
+   "linear_probe": 0.5714285714285714,
+   "lora": 1.0
+  },
+  {
+   "dish": "Olluquito",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Papa rellena",
+   "n": 15,
+   "zero_shot": 0.4666666666666667,
+   "linear_probe": 0.9333333333333333,
+   "lora": 0.9333333333333333
+  },
+  {
+   "dish": "Papa a la huancaína",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 0.9333333333333333,
+   "lora": 0.8666666666666667
+  },
+  {
+   "dish": "Patasca",
+   "n": 6,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Picante de cuy",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Pollo a la brasa",
+   "n": 15,
+   "zero_shot": 0.6,
+   "linear_probe": 1.0,
+   "lora": 0.9333333333333333
+  },
+  {
+   "dish": "Pollo al horno con puré",
+   "n": 15,
+   "zero_shot": 0.6,
+   "linear_probe": 0.8666666666666667,
+   "lora": 0.8666666666666667
+  },
+  {
+   "dish": "Pulpo al olivo",
+   "n": 15,
+   "zero_shot": 0.06666666666666667,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Rocoto relleno",
+   "n": 15,
+   "zero_shot": 0.9333333333333333,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Sopa a la minuta",
+   "n": 10,
+   "zero_shot": 0.8,
+   "linear_probe": 0.7,
+   "lora": 0.5
+  },
+  {
+   "dish": "Tacu tacu",
+   "n": 15,
+   "zero_shot": 0.0,
+   "linear_probe": 0.7333333333333333,
+   "lora": 0.9333333333333333
+  },
+  {
+   "dish": "Tallarín saltado",
+   "n": 2,
+   "zero_shot": 0.0,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Tallarines rojos",
+   "n": 6,
+   "zero_shot": 0.5,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Tallarines verdes",
+   "n": 15,
+   "zero_shot": 0.7333333333333333,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  },
+  {
+   "dish": "Tamales",
+   "n": 15,
+   "zero_shot": 0.8666666666666667,
+   "linear_probe": 1.0,
+   "lora": 1.0
+  }
+ ],
+ "mistakes": [
+  {
+   "file": "Arroz Tapado/75_Arroz_Tapado.jpg",
+   "similarity": 0.829,
+   "zero_shot": "Arroz Chaufa",
+   "linear_probe": "Arroz Tapado",
+   "lora": "Aji de Gallina",
+   "confidence": 0.5475
+  },
+  {
+   "file": "Arroz Tapado/76_Arroz_Tapado.jpg",
+   "similarity": 0.902,
+   "zero_shot": "Papa Rellena",
+   "linear_probe": "Arroz Tapado",
+   "lora": "Rocoto Relleno",
+   "confidence": 0.3246
+  },
+  {
+   "file": "Arroz con Mariscos/09_Arroz_Mariscos.jpg",
+   "similarity": 0.801,
+   "zero_shot": "Arroz con Mariscos",
+   "linear_probe": "Arroz Chaufa",
+   "lora": "Arroz Chaufa",
+   "confidence": 0.7452
+  },
+  {
+   "file": "Carapulcra/02_Carapulcra.jpg",
+   "similarity": 0.77,
+   "zero_shot": "Bisteck a lo Pobre",
+   "linear_probe": "Lentejitas",
+   "lora": "Lentejitas",
+   "confidence": 0.9729
+  },
+  {
+   "file": "Carapulcra/08_Carapulcra.jpg",
+   "similarity": 0.874,
+   "zero_shot": "Arroz Chaufa",
+   "linear_probe": "Lentejitas",
+   "lora": "Lentejitas",
+   "confidence": 0.7019
+  },
+  {
+   "file": "Carapulcra/09_Carapulcra.jpg",
+   "similarity": 0.792,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Carapulcra",
+   "lora": "Picante de cuy",
+   "confidence": 0.5516
+  },
+  {
+   "file": "Carapulcra/10_Carapulcra.jpg",
+   "similarity": 0.859,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Carapulcra",
+   "lora": "Tallarines Rojos",
+   "confidence": 0.987
+  },
+  {
+   "file": "Carapulcra/11_Carapulcra.jpg",
+   "similarity": 0.777,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Chanfainita",
+   "lora": "Picante de cuy",
+   "confidence": 0.5668
+  },
+  {
+   "file": "Carapulcra/15_Carapulcra.jpg",
+   "similarity": 0.853,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Carapulcra",
+   "lora": "Tallarines Rojos",
+   "confidence": 0.6735
+  },
+  {
+   "file": "Cau Cau/86_Cau_Cau.jpg",
+   "similarity": 0.855,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Chanfainita",
+   "lora": "Chanfainita",
+   "confidence": 0.9175
+  },
+  {
+   "file": "Cau Cau/94_Cau_Cau.jpg",
+   "similarity": 0.865,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Cau Cau",
+   "lora": "Chanfainita",
+   "confidence": 0.8877
+  },
+  {
+   "file": "Ceviche/01_Ceviche.jpg",
+   "similarity": 0.765,
+   "zero_shot": "Chicharron de Mariscos",
+   "linear_probe": "Chicharron de Mariscos",
+   "lora": "Chicharron de Mariscos",
+   "confidence": 0.9905
+  },
+  {
+   "file": "Chanfainita/02_Chanfainita.jpg",
+   "similarity": 0.828,
+   "zero_shot": "Arroz Chaufa",
+   "linear_probe": "Lentejitas",
+   "lora": "Cau Cau",
+   "confidence": 0.507
+  },
+  {
+   "file": "Frejoles/08_Frejoles.jpg",
+   "similarity": 0.843,
+   "zero_shot": "Pollo al horno con puré",
+   "linear_probe": "Arroz con Pollo",
+   "lora": "Lentejitas",
+   "confidence": 0.6994
+  },
+  {
+   "file": "Frejoles/09_Frejoles.jpg",
+   "similarity": 0.835,
+   "zero_shot": "Pollo al horno con puré",
+   "linear_probe": "Carapulcra",
+   "lora": "Sopa a la Minuta",
+   "confidence": 0.3429
+  },
+  {
+   "file": "Frejoles/10_Frejoles.jpg",
+   "similarity": 0.802,
+   "zero_shot": "Aji de Gallina",
+   "linear_probe": "Aji de Gallina",
+   "lora": "Lentejitas",
+   "confidence": 0.6395
+  },
+  {
+   "file": "Locro/06_Locro.jpg",
+   "similarity": 0.861,
+   "zero_shot": "Arroz Chaufa",
+   "linear_probe": "Locro",
+   "lora": "Arroz con Mariscos",
+   "confidence": 0.9682
+  },
+  {
+   "file": "Lomo Saltado/03_Lomo_Saltado.jpg",
+   "similarity": 0.783,
+   "zero_shot": "Pulpo al Olivo",
+   "linear_probe": "Olluquito",
+   "lora": "Tacu Tacu",
+   "confidence": 0.6321
+  },
+  {
+   "file": "Lomo Saltado/08_Lomo_Saltado.jpg",
+   "similarity": 0.858,
+   "zero_shot": "Aji de Gallina",
+   "linear_probe": "Escabeche",
+   "lora": "Escabeche",
+   "confidence": 0.5024
+  },
+  {
+   "file": "Lomo Saltado/20_Lomo_Saltado.jpg",
+   "similarity": 0.822,
+   "zero_shot": "Lomo Saltado",
+   "linear_probe": "Lomo Saltado",
+   "lora": "Anticuchos",
+   "confidence": 0.5956
+  },
+  {
+   "file": "Papa Rellena/04_Papa_Rellena.jpg",
+   "similarity": 0.839,
+   "zero_shot": "Papa Rellena",
+   "linear_probe": "Tacu Tacu",
+   "lora": "Rocoto Relleno",
+   "confidence": 0.9616
+  },
+  {
+   "file": "Papa a la Huancaina/37_Papa_Huancaina.jpg",
+   "similarity": 0.794,
+   "zero_shot": "Choclo con Queso",
+   "linear_probe": "Papa a la Huancaina",
+   "lora": "Choclo con Queso",
+   "confidence": 0.4847
+  },
+  {
+   "file": "Papa a la Huancaina/39_Papa_Huancaina.jpg",
+   "similarity": 0.83,
+   "zero_shot": "Aji de Gallina",
+   "linear_probe": "Aji de Gallina",
+   "lora": "Aji de Gallina",
+   "confidence": 0.712
+  },
+  {
+   "file": "Pollo a la Brasa/51_Pollo_A_La_Brasa.jpg",
+   "similarity": 0.883,
+   "zero_shot": "Pollo a la Brasa",
+   "linear_probe": "Pollo a la Brasa",
+   "lora": "Arroz con Pollo",
+   "confidence": 0.8011
+  },
+  {
+   "file": "Pollo al horno con puré/01_Pollo_Horno_Pure.jpg",
+   "similarity": 0.786,
+   "zero_shot": "Pollo al horno con puré",
+   "linear_probe": "Aji de Gallina",
+   "lora": "Aji de Gallina",
+   "confidence": 0.5022
+  },
+  {
+   "file": "Pollo al horno con puré/02_Pollo_Horno_Pure.jpg",
+   "similarity": 0.804,
+   "zero_shot": "Aji de Gallina",
+   "linear_probe": "Aji de Gallina",
+   "lora": "Aji de Gallina",
+   "confidence": 0.4305
+  },
+  {
+   "file": "Sopa a la Minuta/22_Sopa_Minuta.jpg",
+   "similarity": 0.882,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Sopa a la Minuta",
+   "lora": "Aji de Gallina",
+   "confidence": 0.8308
+  },
+  {
+   "file": "Sopa a la Minuta/24_Sopa_Minuta.jpg",
+   "similarity": 0.879,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Caldo de Gallina",
+   "lora": "Caldo de Gallina",
+   "confidence": 0.7262
+  },
+  {
+   "file": "Sopa a la Minuta/98_Sopa_Minuta.jpg",
+   "similarity": 0.93,
+   "zero_shot": "Caldo de Gallina",
+   "linear_probe": "Sopa a la Minuta",
+   "lora": "Caldo de Gallina",
+   "confidence": 0.7874
+  },
+  {
+   "file": "Sopa a la Minuta/99_Sopa_Minuta.jpg",
+   "similarity": 0.916,
+   "zero_shot": "Sopa a la Minuta",
+   "linear_probe": "Caldo de Gallina",
+   "lora": "Caldo de Gallina",
+   "confidence": 0.9077
+  },
+  {
+   "file": "Sopa a la Minuta/100_Sopa_Minuta.jpg",
+   "similarity": 0.894,
+   "zero_shot": "Caldo de Gallina",
+   "linear_probe": "Caldo de Gallina",
+   "lora": "Caldo de Gallina",
+   "confidence": 0.9508
+  },
+  {
+   "file": "Tacu Tacu/42_Tacu_Tacu.jpg",
+   "similarity": 0.823,
+   "zero_shot": "Arroz Tapado",
+   "linear_probe": "Arroz con Mariscos",
+   "lora": "Arroz con Pollo",
+   "confidence": 0.3849
+  }
+ ],
+ "blocks": {
+  "n": 4000,
+  "per_block": [
+   {
+    "block": 1,
+    "linear_probe": 0.77125,
+    "lora": 0.82
+   },
+   {
+    "block": 2,
+    "linear_probe": 0.95125,
+    "lora": 0.955
+   },
+   {
+    "block": 3,
+    "linear_probe": 0.94125,
+    "lora": 0.95875
+   },
+   {
+    "block": 4,
+    "linear_probe": 0.96125,
+    "lora": 0.975
+   },
+   {
+    "block": 5,
+    "linear_probe": 0.89375,
+    "lora": 0.91
+   }
+  ],
+  "linear_probe": 0.90375,
+  "lora": 0.92375,
+  "lora_ci95": [
+   0.9145,
+   0.93175
+  ],
+  "lora_vs_linear_probe": {
+   "top1_difference": 0.02,
+   "ci95": [
+    0.01325,
+    0.0265
+   ],
+   "fixed": 137,
+   "broken": 57,
+   "both_wrong": 248
+  }
+ }
+}

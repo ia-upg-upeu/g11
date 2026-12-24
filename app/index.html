@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlatoSeguro</title>
+<style>
+  :root { --navy:#14213d; --teal:#0f766e; --saffron:#e9a23b; --amber:#b45f06; --slate:#5b6b7a; --light:#eff3f6; --line:#d3dce4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; color:#1b2430; background:#fff; line-height:1.45; }
+  header { background:var(--navy); color:#fff; padding:18px 24px; }
+  header div, main { max-width:1080px; margin:0 auto; }
+  header b { font-size:24px; font-weight:600; } header span { color:#c9d3e0; margin-left:14px; }
+  main { padding:24px; display:grid; grid-template-columns:1fr 1fr; gap:32px; }
+  h2 { font-size:18px; font-weight:600; color:var(--navy); margin:0 0 10px; }
+  .drop { display:flex; align-items:center; justify-content:center; text-align:center; height:340px; border:2px dashed #94a3b8; border-radius:10px; background:var(--light); cursor:pointer; overflow:hidden; color:var(--slate); font-size:18px; }
+  .drop:hover, .drop.over, .drop:focus-within { border-color:var(--teal); }
+  .drop img { width:100%; height:100%; object-fit:contain; }
+  .drop input { position:absolute; opacity:0; width:1px; height:1px; }
+  .ex { display:grid; grid-template-columns:repeat(6,1fr); gap:8px; margin-top:8px; }
+  .ex button { padding:0; border:2px solid transparent; border-radius:8px; overflow:hidden; cursor:pointer; height:64px; background:none; }
+  .ex button:hover, .ex button:focus-visible { border-color:var(--teal); outline:none; }
+  .ex img { width:100%; height:100%; object-fit:cover; display:block; }
+  .small { color:var(--slate); font-size:14px; margin:16px 0 0; }
+  .dish { font-size:34px; font-weight:600; color:var(--navy); line-height:1.15; }
+  .warn { background:#fdf3e1; color:#7a4104; border-radius:8px; padding:10px 14px; margin:12px 0; }
+  .tag { display:inline-block; padding:5px 12px; border-radius:16px; margin:0 6px 6px 0; background:var(--amber); color:#fff; font-weight:600; }
+  .tag.p { background:#fff; color:var(--amber); box-shadow:inset 0 0 0 1.5px var(--amber); }
+  .opt { margin:10px 0; } .opt div:first-child { display:flex; justify-content:space-between; }
+  .bar { height:8px; background:var(--light); border-radius:4px; overflow:hidden; } .bar i { display:block; height:100%; background:var(--teal); }
+  .opt small { color:var(--slate); }
+  .block { margin-top:20px; }
+  nav { background:var(--navy); } nav div { max-width:1080px; margin:0 auto; padding:0 24px; display:flex; gap:6px; flex-wrap:wrap; }
+  nav button { font:600 16px "Segoe UI",sans-serif; color:#c9d3e0; background:none; border:0; padding:10px 18px; border-radius:8px 8px 0 0; cursor:pointer; }
+  nav button:hover, nav button:focus-visible { color:#fff; outline:none; text-decoration:underline; } nav button[aria-selected=true] { background:#fff; color:var(--navy); }
+  .page { max-width:1080px; margin:0 auto; padding:24px; } [hidden] { display:none !important; }
+  .row { display:grid; grid-template-columns:290px 1fr 70px; gap:14px; align-items:center; margin:10px 0; } .row .bar { height:22px; } .row b { text-align:right; }
+  .row span small { display:block; color:var(--slate); font-size:13px; } .bar i.zero { background:var(--saffron); } .bar i.color, .bar i.b32 { background:#94a3b8; }
+  .go { font:600 16px "Segoe UI",sans-serif; background:var(--teal); color:#fff; border:0; border-radius:8px; padding:10px 18px; cursor:pointer; margin:0 8px 8px 0; } .go:disabled { opacity:.5; cursor:default; } .go:focus-visible { outline:3px solid var(--saffron); }
+  .live { display:grid; grid-template-columns:300px 1fr; gap:28px; margin-top:14px; } .live img { width:300px; height:250px; object-fit:cover; border-radius:10px; background:var(--light); display:block; }
+  table { border-collapse:collapse; width:100%; } th { text-align:left; background:var(--navy); color:#fff; font-weight:600; } th, td { padding:10px 12px; border-bottom:1px solid var(--line); } .yes { color:var(--teal); font-weight:600; } .no { color:var(--amber); font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:18px; } .card img { width:100%; height:140px; object-fit:cover; border-radius:8px; display:block; } .card b { display:block; margin-top:6px; color:var(--navy); } .card small { color:var(--slate); display:block; }
+  code { background:var(--light); padding:2px 6px; border-radius:4px; word-break:break-all; }
+  @media (max-width:760px) { .live { grid-template-columns:1fr; } .row { grid-template-columns:1fr 60px; } .row .bar { grid-column:1/-1; order:3; } main { grid-template-columns:1fr; } .drop { height:260px; } }
+</style>
+</head>
+<body>
+<header><div><b>PlatoSeguro</b><span>¿Qué plato es y qué alérgenos suele llevar?</span></div></header>
+<nav><div role="tablist"><button role="tab" data-p="try" aria-selected="true">Probar una foto</button><button role="tab" data-p="cmp" aria-selected="false">Comparar modelos</button><button role="tab" data-p="all" aria-selected="false">Los 40 platos</button></div></nav>
+<main id="try">
+  <section>
+    <h2>Foto del plato</h2>
+    <label class="drop" id="drop"><input type="file" id="file" accept="image/*"><span id="hint">Haga clic para elegir una foto<br>o arrástrela aquí</span></label>
+    <div id="examples" hidden><p class="small">Fotos de prueba (el modelo no las usó para aprender):</p><div class="ex" id="ex"></div><p class="small" id="real"></p></div>
+  </section>
+  <section id="out" aria-live="polite"><h2>Resultado</h2><p class="small">Aquí aparecerán el plato, la confianza y los alérgenos habituales.</p></section>
+</main>
+<div class="page" id="cmp" hidden>
+  <h2>De cada 100 fotos de prueba, ¿cuántas acierta cada modelo?</h2>
+  <p class="small" style="margin:0 0 12px">Resultado oficial con las mismas 520 fotos, que ningún modelo usó para aprender.</p>
+  <div id="bars"></div>
+  <h2 class="block" style="margin-top:32px">Compruébelo ahora: la misma foto para los tres modelos</h2>
+  <button class="go" id="own">Adjuntar mi foto</button><input type="file" id="cfile" accept="image/*" hidden><button class="go" id="one">Otra foto al azar</button><button class="go" id="many">Probar 20 fotos al azar</button>
+  <div class="live"><div><img id="cimg" alt=""><p class="small" id="creal" style="margin-top:8px"></p></div>
+  <div aria-live="polite"><table><thead><tr><th>Modelo</th><th>Qué respondió</th><th id="chead">Aciertos</th></tr></thead><tbody id="ctab"></tbody></table><p class="small" id="cnote"></p></div></div>
+</div>
+<div class="page" id="all" hidden>
+  <h2>Los 40 platos que reconoce</h2>
+  <p>Son 4 000 fotos, 100 por plato, en esta carpeta: <code id="folder"></code><br>Fuente: PeruFoodNet, Universidad de Lima (CC BY 4.0). «Acierto» compara CLIP sin entrenar → CLIP + ajuste en las fotos de prueba de cada plato.</p>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const pct = v => (v * 100).toFixed(1).replace(".", ",") + " %";
+let turn = 0;
+function show(html) { $("out").innerHTML = "<h2>Resultado</h2>" + html; }
+async function analyse(blob, real) {
+  const mine = ++turn, img = new Image();
+  img.src = URL.createObjectURL(blob); img.alt = "Foto elegida";
+  $("hint").replaceChildren(); $("drop").querySelectorAll("img").forEach(e => e.remove()); $("drop").append(img);
+  $("real").textContent = real ? "Plato real de esta foto: " + real : "";
+  show("<p>Analizando la foto…</p>");
+  let r;
+  try { r = await (await fetch("/predict", { method: "POST", body: blob })).json(); }
+  catch { r = { error: "No hay conexión con el programa. ¿Se cerró la ventana negra?" }; }
+  if (mine !== turn) return;
+  if (r.error) return show('<p class="warn"></p>'), $("out").querySelector(".warn").textContent = r.error;
+  const a = r.options[0], pool = r.sure ? [a] : r.options;
+  const usual = [...new Set(pool.flatMap(o => o.usual))], possible = [...new Set(pool.flatMap(o => o.possible))].filter(t => !usual.includes(t));
+  const tags = (l, c) => l.map(t => `<span class="tag ${c}">${t}</span>`).join("");
+  show(`<div class="dish">${a.dish}</div><div>Confianza: ${pct(a.confidence)}</div>`
+    + (r.sure ? "" : '<p class="warn"><b>No estoy seguro.</b> Revise las tres opciones y pregunte qué plato es.</p>')
+    + `<div class="block"><h2>${r.sure ? "Alérgenos que suele llevar" : "Alérgenos de las tres opciones"}</h2>${usual.length ? tags(usual, "") : "<p>No identifico alérgenos habituales. Eso no garantiza que no los tenga.</p>"}</div>`
+    + (possible.length ? `<div class="block"><h2>Según la receta, también podría llevar</h2>${tags(possible, "p")}</div>` : "")
+    + `<div class="block"><h2>Las tres opciones</h2>` + r.options.map(o => `<div class="opt"><div><span>${o.dish}</span><b>${pct(o.confidence)}</b></div><div class="bar"><i style="width:${o.confidence * 100}%"></i></div><small>Suele llevar: ${o.usual.join(", ") || "sin alérgenos habituales identificados"}</small></div>`).join("") + "</div>"
+    + '<p class="warn"><b>Confirme siempre con el restaurante.</b> La receta puede cambiar y la foto no muestra todos los ingredientes.</p>');
+}
+$("file").onchange = e => { if (e.target.files[0]) analyse(e.target.files[0]); e.target.value = ""; };
+["dragover", "dragleave", "drop"].forEach(n => $("drop").addEventListener(n, e => { e.preventDefault(); $("drop").classList.toggle("over", n === "dragover"); if (n === "drop" && e.dataTransfer.files[0]) analyse(e.dataTransfer.files[0]); }));
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  ["try", "cmp", "all"].forEach(p => $(p).hidden = p !== b.dataset.p);
+});
+const MODEL = { b32: ["CLIP pequeño, sin entrenar", "ViT-B/32, solo con frases"], zero: ["CLIP, sin entrenar", "ViT-B/16, la línea base"], color: ["Solo colores, entrenado", "mira los colores, no las formas"], probe: ["CLIP + ajuste", "el modelo de PlatoSeguro"] };
+let D, score = {}, seen = 0, queue = [];
+const name = k => `<b>${MODEL[k][0]}</b>`;
+function table(c, real) {
+  // Own photos have no known dish: show the answers and their confidence, without scoring them.
+  if (c && !real) { $("chead").textContent = "Confianza"; $("ctab").innerHTML = ["color", "zero", "probe"].map(k => `<tr><td>${name(k)}</td><td><b>${c[k].dish}</b></td><td>${pct(c[k].confidence)}</td></tr>`).join(""); return; }
+  $("chead").textContent = "Aciertos";
+  $("ctab").innerHTML = ["color", "zero", "probe"].map(k => { const ok = c && c[k].dish === real;
+    return `<tr><td>${name(k)}</td><td class="${c ? (ok ? "yes" : "no") : ""}">${c ? (ok ? "✓ " : "✗ ") + c[k].dish : "…"}</td><td>${seen ? (score[k] || 0) + " de " + seen : "—"}</td></tr>`; }).join("");
+}
+async function next() {
+  // Without repetition until the 520 test photos have been used.
+  if (!queue.length) { queue = [...D.test]; for (let i = queue.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [queue[i], queue[j]] = [queue[j], queue[i]]; } }
+  const t = queue.pop();
+  const r = await (await fetch("/predict", { method: "POST", body: await (await fetch("/photo/" + t.id)).blob() })).json();
+  $("cimg").src = "/thumb/" + t.id; $("cimg").alt = t.dish; $("creal").innerHTML = `Plato real: <b>${t.dish}</b><br>Archivo: ${t.name}`;
+  seen++; ["color", "zero", "probe"].forEach(k => { if (r.compare[k].dish === t.dish) score[k] = (score[k] || 0) + 1; });
+  table(r.compare, t.dish);
+}
+const busy = v => ["own", "one", "many"].forEach(b => $(b).disabled = v);
+async function own(file) {
+  busy(true); $("cimg").src = URL.createObjectURL(file); $("cimg").alt = "Su foto"; $("creal").textContent = "Su foto: " + file.name;
+  $("ctab").innerHTML = ""; $("cnote").textContent = "Analizando la foto…";
+  try { const r = await (await fetch("/predict", { method: "POST", body: file })).json();
+    if (r.error) $("cnote").textContent = r.error;
+    else { table(r.compare); $("cnote").textContent = "No sumo aciertos porque el programa no sabe qué plato es en realidad. Solo reconoce los 40 platos de la lista" + (r.sure ? "." : "; en esta foto, CLIP + ajuste no está seguro."); } }
+  catch { $("cnote").textContent = "No hay conexión con el programa. ¿Se cerró la ventana negra?"; }
+  busy(false);
+}
+$("own").onclick = () => $("cfile").click();
+$("cfile").onchange = e => { const f = e.target.files[0]; e.target.value = ""; if (f) own(f); };
+$("cmp").addEventListener("dragover", e => e.preventDefault());
+$("cmp").addEventListener("drop", e => { e.preventDefault(); if (!$("own").disabled && e.dataTransfer.files[0]) own(e.dataTransfer.files[0]); });
+async function run(n) {
+  busy(true);
+  if (n > 1) { seen = 0; score = {}; }
+  try { for (let i = 0; i < n; i++) { $("cnote").textContent = n > 1 ? `Probando foto ${i + 1} de ${n}…` : ""; await next(); }
+    $("cnote").textContent = n > 1 ? "Listo. Con solo 20 fotos el número cambia en cada intento; el resultado oficial es el de las 520 fotos." : "Verde: acertó. Naranja: se equivocó."; }
+  catch { $("cnote").textContent = "No hay conexión con el programa. ¿Se cerró la ventana negra?"; }
+  busy(false);
+}
+$("one").onclick = () => run(1); $("many").onclick = () => run(20);
+fetch("/data").then(r => r.json()).then(d => {
+  D = d; $("examples").hidden = false; $("folder").textContent = d.folder; table();
+  d.examples.forEach((x, i) => { const b = document.createElement("button"); b.setAttribute("aria-label", "Foto de prueba " + (i + 1)); b.innerHTML = `<img src="/thumb/${x.id}" alt="">`;
+    b.onclick = async () => analyse(await (await fetch("/photo/" + x.id)).blob(), x.dish); $("ex").append(b); });
+  $("bars").innerHTML = d.results.map(m => `<div class="row"><span>${name(m.key)}<small>${MODEL[m.key][1]}</small></span><div class="bar"><i class="${m.key}" style="width:${m.top1 * 100}%"></i></div><b>${pct(m.top1)}</b></div>`).join("");
+  $("grid").innerHTML = d.dishes.map((x, i) => `<div class="card"><img loading="lazy" src="/thumb/${x.id}" alt="${x.dish}"><b>${i + 1}. ${x.dish}</b><small>Suele llevar: ${x.usual.join(", ") || "sin alérgenos habituales identificados"}</small><small>Acierto: ${Math.round(x.zero * 100)} % → ${Math.round(x.probe * 100)} % (${x.test} fotos)</small></div>`).join("");
+});
+</script>
+</body>
+</html>
