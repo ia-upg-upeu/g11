@@ -7,13 +7,13 @@
 | **Curso** | Inteligencia Artificial · Especialización en Ciencia de Datos · UPeU · Dr. Marcondes Ricarte |
 | **Cliente** | Ficticio: agencia de turismo gastronómico de Lima |
 | **Modalidad** | Imagen (visión por computadora con un modelo imagen-texto) |
-| **Estado** | CP1 ☑ · CP2 ☑ |
+| **Estado** | CP1 ☑ · CP2 ☑ · CP3 ☑ |
 
 ## En pocas palabras
 
 Una persona con alergia a los mariscos llega a un restaurante peruano y ve un plato que no conoce. La idea de PlatoSeguro es recibir una foto del plato, decir qué plato es (con tres opciones y su nivel de confianza) y avisar qué ingredientes que suelen causar alergia lleva normalmente ese plato, siempre con la indicación de confirmarlo con el restaurante.
 
-En el CP1 definí el problema, el cliente y el artículo base. En el CP2 preparé las 4 000 fotos de PeruFoodNet sin trampas (descubrí que muchas son el mismo plato fotografiado varias veces) y medí cuánto acierta CLIP, un modelo que reconoce imágenes sin entrenamiento previo: **44 % en el primer intento y 64 % entre sus cinco primeras opciones**, frente al 2,5 % que daría el azar. Con un primer ajuste (un clasificador sencillo entrenado sobre CLIP) el acierto en las mismas fotos de prueba sube a **93,5 %**.
+En el CP1 definí el problema, el cliente y el artículo base. En el CP2 preparé las 4 000 fotos de PeruFoodNet sin trampas (descubrí que muchas son el mismo plato fotografiado varias veces) y medí cuánto acierta CLIP, un modelo que reconoce imágenes sin entrenamiento previo: **44 % en el primer intento y 64 % entre sus cinco primeras opciones**, frente al 2,5 % que daría el azar. Con un primer ajuste (un clasificador sencillo entrenado sobre CLIP) el acierto en las mismas fotos de prueba sube a **93,5 %**. En el CP3 ajusté el propio CLIP con LoRA: **93,8 %** en prueba y, en la comprobación más exigente, de 90,4 % a **92,4 %**.
 
 ## Mis entregas
 
@@ -21,7 +21,8 @@ En el CP1 definí el problema, el cliente y el artículo base. En el CP2 prepar�
 |---|---|---|
 | **CP1**: problema, cliente y artículo base | Problema, cliente, métricas, PEAS, artículo base y viabilidad | [Sección 1](#1-problema-y-cliente-cp1) · [Sección 2](#2-artículo-científico-base-cp1) · [Decisiones](docs/decisions.md) · [Diapositivas](docs/presentations/cp1/cp1-problema-cliente-y-articulo.pdf) · [Informe PDF](docs/presentations/cp1/informe-cp1.pdf) · [Informe Word](docs/presentations/cp1/informe-cp1.docx) |
 | **CP2**: datos y línea base | Datos sin fuga, línea base medida y análisis de errores | [Sección 3](#3-datos-cp2) · [Sección 4](#4-línea-base-cp2) · [Detalle de los datos](data/README.md) · [Experimentos](docs/experiments.md) · [Diapositivas](docs/presentations/cp2/cp2-datos-y-linea-base.pdf) · [Informe PDF](docs/presentations/cp2/informe-cp2.pdf) · [Informe Word](docs/presentations/cp2/informe-cp2.docx) |
-| **Artículo base**: CLIP | Idea, método, resultados, análisis crítico, relación con PlatoSeguro y primer ajuste | [Diapositivas](docs/presentations/articulo-base/articulo-base-clip.pdf) · [Sección 2](#2-artículo-científico-base-cp1) |
+| **CP3**: mejora del modelo | Ajuste fino con LoRA, comparación con la línea base y análisis de errores | [Sección 5](#5-mejora-del-modelo-ajuste-fino-con-lora-cp3) · [Experimentos](docs/experiments.md) |
+| **Artículo base**: CLIP | Idea, método, resultados, análisis crítico, relación con PlatoSeguro y primer ajuste | [Diapositivas](docs/presentations/base-paper.pdf) · [Sección 2](#2-artículo-científico-base-cp1) |
 
 ## 1. Problema y cliente (CP1)
 
@@ -184,7 +185,73 @@ La mejora se mantiene con bloques completos, pero el ajuste falla casi la mitad 
 
 Registro completo de experimentos en [`docs/experiments.md`](docs/experiments.md) y decisiones en [`docs/decisions.md`](docs/decisions.md).
 
-## 5. Cómo ejecutar
+## 5. Mejora del modelo: ajuste fino con LoRA (CP3)
+
+El primer ajuste deja CLIP congelado y falla casi la mitad de las veces en las fotos menos parecidas a las de entrenamiento. En esta mejora también se ajusta la parte de CLIP que mira la foto.
+
+- **Método:** LoRA. Los pesos originales de CLIP ViT-B/16 no cambian; junto a las capas de atención (consulta y valor, 12 bloques) se entrena una corrección pequeña. Código en [`src/project/lora.py`](src/project/lora.py) y [`scripts/train_lora.py`](scripts/train_lora.py).
+- **Punto de partida:** los vectores de los 40 platos empiezan siendo las frases de la línea base, así que el modelo arranca con el mismo acierto de CLIP sin entrenar.
+- **Fotos variadas:** en cada vuelta cada foto se recorta, se refleja y cambia de luz y color al azar.
+- **Parámetros entrenados:** 315 392 (cerca del 0,2 % de CLIP).
+- **Hiperparámetros:** rango 8, alfa 16, AdamW, tasa de aprendizaje 0,0002, decaimiento 0,05, lote de 32, 8 vueltas, semilla 42.
+
+**Elección en validación (549 fotos).** Las tres mejores configuraciones quedan a dos fotos de distancia o menos, por lo que elegí la de menor pérdida.
+
+| Configuración | Top-1 | Pérdida |
+|---|---|---|
+| Sin variar las fotos, tasa 0,0002 | 94,0 % | 0,203 |
+| **Fotos variadas, tasa 0,0002** | **94,2 %** | **0,199** |
+| Fotos variadas, tasa 0,0005 | 94,4 % | 0,237 |
+| Fotos variadas, tasa 0,001 | 92,5 % | 0,386 |
+
+**Curva de la configuración elegida** ([`eval/finetuning/final.json`](eval/finetuning/final.json))
+
+| Vuelta | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| Acierto en entrenamiento | — | 78,9 % | 98,8 % | 99,7 % | 99,8 % | 99,9 % | 99,9 % | 99,8 % | 99,8 % |
+| Acierto en validación | 44,4 % | 89,3 % | 91,6 % | 91,4 % | 93,3 % | 93,6 % | 93,6 % | 94,4 % | 94,2 % |
+| Pérdida en validación | 2,316 | 0,393 | 0,306 | 0,273 | 0,244 | 0,231 | 0,210 | 0,195 | 0,199 |
+
+### Comparación con la línea base (las mismas 520 fotos de prueba)
+
+| Modelo | Top-1 [IC 95 %] | Top-3 | Top-5 | F1 macro |
+|---|---|---|---|---|
+| Línea base: CLIP sin entrenar | 44,0 % [40,0; 48,3] | 57,3 % | 64,0 % | 0,35 |
+| Primer ajuste: clasificador lineal | 93,5 % [91,3; 95,6] | 97,7 % | 99,0 % | 0,92 |
+| **Mejora: LoRA** | **93,8 % [91,7; 95,8]** | **98,8 %** | **99,2 %** | **0,92** |
+
+| Comprobación exigente | Fotos | Sin entrenar | Clasificador lineal | LoRA |
+|---|---|---|---|---|
+| Cinco bloques de fotos consecutivas, cada uno evaluado sin haberlo visto | 4 000 | 41,5 % | 90,4 % | **92,4 %** |
+| Prueba, similitud con entrenamiento de 0,90 o más | 313 | 47,0 % | 99,7 % | 99,0 % |
+| Prueba, similitud de 0,85 a 0,90 | 162 | 41,4 % | 92,0 % | 93,2 % |
+| Prueba, similitud menor de 0,85 | 45 | 33,3 % | 55,6 % | 60,0 % |
+
+**Lectura**
+- Frente a la línea base, LoRA sube 49,8 puntos, IC 95 % [45,4; 54,2]: corrige 267 fotos y empeora 8.
+- Frente al clasificador lineal, en la prueba oficial **empata**: +0,4 puntos [−1,5; 2,3]; corrige 14 fotos y empeora 12.
+- En los cinco bloques, con las 4 000 fotos, la ventaja es de **+2,0 puntos** [1,3; 2,7] y aparece en los cinco. El intervalo trata cada foto como independiente, aunque muchas son del mismo plato.
+- En las 45 fotos menos parecidas la diferencia son 2 aciertos: no alcanza para afirmar una mejora.
+
+### Análisis de errores
+
+- **Corregidos:** ocopa pasa de 57 % a 100 %, tacu tacu de 73 % a 93 % y cau cau de 60 % a 80 %.
+- **Empeoran:** carapulcra baja de 5 a 2 aciertos de 8, y sopa a la minuta de 7 a 5 de 10 (en 4 casos responde caldo de gallina).
+- **Persisten:** carapulcra → lentejitas y sopa a la minuta → caldo de gallina, platos parecidos a la vista.
+- **Errores que ocultan pescado o mariscos** (68 fotos de cinco platos marinos): 23 en la línea base, 2 en el clasificador lineal y 1 en LoRA (arroz con mariscos → arroz chaufa).
+- **Confianza:** media de 0,98 cuando acierta y 0,69 cuando falla. Algunos errores tienen confianza alta, como ceviche → chicharrón de mariscos (0,99), así que el aviso de confirmar con el restaurante sigue siendo necesario.
+
+### Recursos usados
+
+| Recurso | Previsto en el CP1 | Medido |
+|---|---|---|
+| Tarjeta gráfica | RTX 3050 de 4 GB, media precisión | La misma; máximo de 2,8 GB de memoria |
+| Tiempo | Unos 6 minutos para evaluar; no estimé el entrenamiento | 5 minutos por entrenamiento; unos 45 minutos en total (4 configuraciones, modelo final y 5 bloques) |
+| Tamaño del ajuste | No estimado | 1,3 MB |
+
+Los pesos no se incluyen en el repositorio; se generan con `python scripts/train_lora.py --run final --test --save`.
+
+## 6. Cómo ejecutar
 
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
@@ -197,6 +264,9 @@ python scripts/classic_baseline.py       # referencia clásica, con partición a
 python scripts/compare_baselines.py      # comparación pareada en prueba
 python scripts/train_linear_probe.py     # primer ajuste: clasificador lineal sobre CLIP
 python scripts/check_linear_probe.py     # prueba exigente del ajuste
+python scripts/train_lora.py --run final --test --save   # mejora del CP3 (requiere GPU)
+for b in 1 2 3 4 5; do python scripts/train_lora.py --run block$b --block $b; done
+python scripts/compare_finetuning.py final   # comparación de los tres modelos
 python app/app.py                        # demostración local en http://127.0.0.1:7860
 python -m pytest -q                      # pruebas rápidas (no requieren GPU ni datos)
 ```
@@ -205,11 +275,11 @@ python -m pytest -q                      # pruebas rápidas (no requieren GPU ni
 
 La línea base completa (validación y prueba, cuatro configuraciones) tarda unos 6 minutos en una RTX 3050 de 4 GB.
 
-## 6. Créditos y licencias
+## 7. Créditos y licencias
 
 - **Datos:** PeruFoodNet, Arzola Gutiérrez, Canchari Muñoz y Escobedo Cárdenas (Universidad de Lima), CC BY 4.0. No modifiqué las fotos; solo creé la partición y las agrupaciones.
 - **Modelos:** CLIP ViT-B/32 y ViT-B/16 de OpenAI (licencia MIT), descargados desde Hugging Face.
 - **Bibliotecas:** PyTorch, Transformers, scikit-learn, NumPy y Pillow.
 - **Plantilla:** estructura del repositorio y flujo de trabajo del curso (Dr. Marcondes Ricarte).
-- **Desarrollo propio:** agrupamiento por sesión y partición sin fuga, comprobación de fuga, evaluación de la línea base, referencia clásica, comparación pareada, primer ajuste con su prueba exigente y análisis de errores.
+- **Desarrollo propio:** agrupamiento por sesión y partición sin fuga, comprobación de fuga, evaluación de la línea base, referencia clásica, comparación pareada, primer ajuste con su prueba exigente, ajuste fino con LoRA y análisis de errores.
 - **Código:** licencia MIT (ver [`LICENSE`](LICENSE)).

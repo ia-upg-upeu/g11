@@ -1,0 +1,94 @@
+{
+ "run": "noaug_lr2e-4",
+ "config": {
+  "rank": 8,
+  "alpha": 16,
+  "lr": 0.0002,
+  "weight_decay": 0.05,
+  "epochs": 8,
+  "batch": 32,
+  "seed": 42,
+  "no_augment": true,
+  "block": null,
+  "augment": false,
+  "targets": "q_proj, v_proj (12 layers)"
+ },
+ "trained_parameters": 315392,
+ "n_train": 2931,
+ "n_check": 549,
+ "check_set": "validation",
+ "train_seconds": 301.2,
+ "peak_gpu_memory_gb": 2.79,
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "history": [
+  {
+   "epoch": 0,
+   "check_top1": 0.4444444444444444,
+   "check_loss": 2.3157854080200195
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.8026774353910606,
+   "train_top1": 0.8162774725274725,
+   "check_top1": 0.8998178506375227,
+   "check_loss": 0.33973485231399536,
+   "seconds": 34.6
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.01592155984490291,
+   "train_top1": 0.9975961538461539,
+   "check_top1": 0.9289617486338798,
+   "check_loss": 0.2432088702917099,
+   "seconds": 68.9
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0011415630032098596,
+   "train_top1": 1.0,
+   "check_top1": 0.930783242258652,
+   "check_loss": 0.2243037223815918,
+   "seconds": 103.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.0002618851111357479,
+   "train_top1": 1.0,
+   "check_top1": 0.941712204007286,
+   "check_loss": 0.20453417301177979,
+   "seconds": 138.7
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.0001670435937070339,
+   "train_top1": 1.0,
+   "check_top1": 0.941712204007286,
+   "check_loss": 0.20344221591949463,
+   "seconds": 175.7
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.00014277851852846773,
+   "train_top1": 1.0,
+   "check_top1": 0.941712204007286,
+   "check_loss": 0.20288468897342682,
+   "seconds": 212.8
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.00013145612040086865,
+   "train_top1": 1.0,
+   "check_top1": 0.941712204007286,
+   "check_loss": 0.20278221368789673,
+   "seconds": 249.0
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.00012840433055816402,
+   "train_top1": 1.0,
+   "check_top1": 0.9398907103825137,
+   "check_loss": 0.20270489156246185,
+   "seconds": 301.2
+  }
+ ]
+}

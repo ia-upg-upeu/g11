@@ -16,6 +16,9 @@ Todos los experimentos usan la semilla 42 y la partición de `eval/split_manifes
 | E10 | 2026-12-19 | CLIP ViT-B/16 congelado + regresión logística | Entrenamiento (2 931) → validación → prueba (520) | C en {0,1; 0,3; 1; 3; 10; 30; 100; 300; 1 000}; elegido 300 en validación; 20 520 parámetros | Validación: 92,3 %. Prueba: top-1 93,5 % [91,3; 95,6], top-3 97,7 %, top-5 99,0 %, F1 macro 0,92 | +49,4 puntos [44,8; 53,8] frente a E06 |
 | E11 | 2026-12-19 | E10 | 4 000 fotos en 5 bloques consecutivos por plato | Cada bloque se evalúa sin él ni sus grupos en entrenamiento; C = 300 | Top-1 90,3 % (bloques: 76,1 a 96,0 %); CLIP sin entrenar: 41,5 % | La mejora se mantiene; el bloque 1 baja porque tallarín saltado se queda sin fotos de entrenamiento |
 | E12 | 2026-12-19 | E10 | Prueba (520) según similitud con entrenamiento | Similitud coseno ViT-B/16 con la foto más parecida del mismo plato | ≥ 0,90: 99,7 %; 0,85–0,90: 92,0 %; < 0,85: 55,6 % (45 fotos) | El ajuste rinde menos en fotos distintas a las de entrenamiento |
+| E13 | 2026-12-24 | CLIP ViT-B/16 + LoRA (rango 8, 315 392 parámetros) | Entrenamiento (2 931) → validación (549) | 8 vueltas, lote 32, AdamW; sin variar fotos (tasa 0,0002) y con fotos variadas (0,0002; 0,0005; 0,001) | Top-1: 94,0 / 94,2 / 94,4 / 92,5 %; pérdida: 0,203 / 0,199 / 0,237 / 0,386 | Casi empate; elegida la de menor pérdida: fotos variadas y 0,0002 |
+| E14 | 2026-12-24 | E13 elegida | Prueba (520) | Semilla 42; 292 s; 2,8 GB de GPU | Top-1 93,8 % [91,7; 95,8], top-3 98,8 %, top-5 99,2 %, F1 macro 0,92 | +49,8 puntos frente a E06; empate con E10 (+0,4 [−1,5; 2,3]) |
+| E15 | 2026-12-24 | E13 elegida frente a E10 | 4 000 fotos en 5 bloques | Un entrenamiento por bloque, sin él ni sus grupos | LoRA 92,4 %; clasificador lineal 90,4 % | +2,0 puntos [1,3; 2,7]; mejora en los cinco bloques |
 
 ## Archivos de resultados
 
@@ -25,4 +28,5 @@ Todos los experimentos usan la semilla 42 y la partición de `eval/split_manifes
 - `eval/baseline/comparison_test.json`: comparación pareada (E08).
 - `eval/adjustment/linear_probe.json` y `linear_probe_test.csv`: primer ajuste (E10).
 - `eval/adjustment/linear_probe_check.json`: prueba exigente (E11–E12).
+- `eval/finetuning/*.json`: configuración y curva de cada entrenamiento (E13–E15); `comparison.json` reúne la comparación y los errores.
 - `eval/error_analysis.csv`: análisis de errores (E09).
